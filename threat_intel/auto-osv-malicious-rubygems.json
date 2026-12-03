@@ -1,7 +1,7 @@
 {
   "schema_version": "0.2.0",
   "_comment": "OSV malicious-packages MAL-* advisories for the rubygems ecosystem (ossf/malicious-packages, mirrored via osv.dev). Auto-generated; do not hand-edit. Conversion via internal/osv (same as tools/osvcatalog).",
-  "_generated_utc": "2026-11-27T16:45:29Z",
+  "_generated_utc": "2026-12-03T07:37:16Z",
   "_source": "https://github.com/ossf/malicious-packages",
   "entries": [
     {"id":"MAL-2023-11","name":"Malicious code in microsoft_kiota_http (RubyGems)","ecosystem":"rubygems","package":"microsoft_kiota_http","versions":["6.0.1"],"severity":"critical","source":"https://osv.dev/vulnerability/MAL-2023-11"},
@@ -1795,6 +1795,14 @@
     {"id":"MAL-2026-20684","name":"Malicious code in Dendreo (RubyGems)","ecosystem":"rubygems","package":"Dendreo","versions":["1.1.3","1.1.4"],"severity":"critical","source":"https://osv.dev/vulnerability/MAL-2026-20684"},
     {"id":"MAL-2026-20685","name":"Malicious code in fastlane-plugin-run_tests_firebase_testlab (RubyGems)","ecosystem":"rubygems","package":"fastlane-plugin-run_tests_firebase_testlab","versions":["0.3.2"],"severity":"critical","source":"https://osv.dev/vulnerability/MAL-2026-20685"},
     {"id":"MAL-2026-20686","name":"Malicious code in git_credential_manager (RubyGems)","ecosystem":"rubygems","package":"git_credential_manager","versions":["2.8.0","2.8.1","2.8.2","2.8.3"],"severity":"critical","source":"https://osv.dev/vulnerability/MAL-2026-20686"},
+    {"id":"MAL-2026-21028","name":"Malicious code in coincheck (RubyGems)","ecosystem":"rubygems","package":"coincheck","versions":["19.4.10"],"severity":"critical","source":"https://osv.dev/vulnerability/MAL-2026-21028"},
+    {"id":"MAL-2026-21029","name":"Malicious code in coincheck-api (RubyGems)","ecosystem":"rubygems","package":"coincheck-api","versions":["19.4.10"],"severity":"critical","source":"https://osv.dev/vulnerability/MAL-2026-21029"},
+    {"id":"MAL-2026-21030","name":"Malicious code in coincheck-common (RubyGems)","ecosystem":"rubygems","package":"coincheck-common","versions":["19.4.10"],"severity":"critical","source":"https://osv.dev/vulnerability/MAL-2026-21030"},
+    {"id":"MAL-2026-21031","name":"Malicious code in coincheck-core (RubyGems)","ecosystem":"rubygems","package":"coincheck-core","versions":["19.4.10"],"severity":"critical","source":"https://osv.dev/vulnerability/MAL-2026-21031"},
+    {"id":"MAL-2026-21032","name":"Malicious code in coincheck-main (RubyGems)","ecosystem":"rubygems","package":"coincheck-main","versions":["19.4.10"],"severity":"critical","source":"https://osv.dev/vulnerability/MAL-2026-21032"},
+    {"id":"MAL-2026-21033","name":"Malicious code in coincheck-test (RubyGems)","ecosystem":"rubygems","package":"coincheck-test","versions":["19.4.10"],"severity":"critical","source":"https://osv.dev/vulnerability/MAL-2026-21033"},
+    {"id":"MAL-2026-21034","name":"Malicious code in coincheck_core (RubyGems)","ecosystem":"rubygems","package":"coincheck_core","versions":["19.4.10"],"severity":"critical","source":"https://osv.dev/vulnerability/MAL-2026-21034"},
+    {"id":"MAL-2026-21035","name":"Malicious code in coincheck_internal (RubyGems)","ecosystem":"rubygems","package":"coincheck_internal","versions":["19.4.10"],"severity":"critical","source":"https://osv.dev/vulnerability/MAL-2026-21035"},
     {"id":"MAL-2026-2259","name":"Malicious code in monolith-twirp-loops-core (RubyGems)","ecosystem":"rubygems","package":"monolith-twirp-loops-core","versions":["1.0.2"],"severity":"critical","source":"https://osv.dev/vulnerability/MAL-2026-2259"},
     {"id":"MAL-2026-2260","name":"Malicious code in monolith-twirp-pullsd-pullrequestinfo (RubyGems)","ecosystem":"rubygems","package":"monolith-twirp-pullsd-pullrequestinfo","versions":["1.0.1"],"severity":"critical","source":"https://osv.dev/vulnerability/MAL-2026-2260"},
     {"id":"MAL-2026-2261","name":"Malicious code in monolith-twirp-pullsd-repositories (RubyGems)","ecosystem":"rubygems","package":"monolith-twirp-pullsd-repositories","versions":["1.0.10"],"severity":"critical","source":"https://osv.dev/vulnerability/MAL-2026-2261"},

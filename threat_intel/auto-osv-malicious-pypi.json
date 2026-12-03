@@ -1,7 +1,7 @@
 {
   "schema_version": "0.2.0",
   "_comment": "OSV malicious-packages MAL-* advisories for the pypi ecosystem (ossf/malicious-packages, mirrored via osv.dev). Auto-generated; do not hand-edit. Conversion via internal/osv (same as tools/osvcatalog).",
-  "_generated_utc": "2026-12-02T02:49:21Z",
+  "_generated_utc": "2026-12-03T07:37:16Z",
   "_source": "https://github.com/ossf/malicious-packages",
   "entries": [
     {"id":"MAL-2022-7421","name":"Malicious code in ascii2text (PyPI)","ecosystem":"pypi","package":"ascii2text","versions":["*"],"severity":"critical","source":"https://osv.dev/vulnerability/MAL-2022-7421"},
@@ -11198,6 +11198,9 @@
     {"id":"MAL-2026-20897","name":"Malicious code in skytext (PyPI)","ecosystem":"pypi","package":"skytext","versions":["*"],"severity":"critical","source":"https://osv.dev/vulnerability/MAL-2026-20897"},
     {"id":"MAL-2026-20898","name":"Malicious code in slogsec (PyPI)","ecosystem":"pypi","package":"slogsec","versions":["*"],"severity":"critical","source":"https://osv.dev/vulnerability/MAL-2026-20898"},
     {"id":"MAL-2026-20944","name":"Malicious code in shenghuo2-getshell (PyPI)","ecosystem":"pypi","package":"shenghuo2-getshell","versions":["0.0.1"],"severity":"critical","source":"https://osv.dev/vulnerability/MAL-2026-20944"},
+    {"id":"MAL-2026-20955","name":"Malicious code in reuquests (PyPI)","ecosystem":"pypi","package":"reuquests","versions":["2.28.2"],"severity":"critical","source":"https://osv.dev/vulnerability/MAL-2026-20955"},
+    {"id":"MAL-2026-21000","name":"Malicious code in calculates (PyPI)","ecosystem":"pypi","package":"calculates","versions":["1.0.1","1.0.2"],"severity":"critical","source":"https://osv.dev/vulnerability/MAL-2026-21000"},
+    {"id":"MAL-2026-21001","name":"Malicious code in pylithium (PyPI)","ecosystem":"pypi","package":"pylithium","versions":["0.0.1","0.0.2","0.1.0","1.0.1"],"severity":"critical","source":"https://osv.dev/vulnerability/MAL-2026-21001"},
     {"id":"MAL-2026-2106","name":"Malicious code in dmclc (PyPI)","ecosystem":"pypi","package":"dmclc","versions":["2.1.0","2.1.1","2.1.10","2.1.2","2.1.3","2.1.5","2.1.6","2.1.7","2.1.9"],"severity":"critical","source":"https://osv.dev/vulnerability/MAL-2026-2106"},
     {"id":"MAL-2026-2107","name":"Malicious code in financial-crimes-general-utils (PyPI)","ecosystem":"pypi","package":"financial-crimes-general-utils","versions":["3.9.12"],"severity":"critical","source":"https://osv.dev/vulnerability/MAL-2026-2107"},
     {"id":"MAL-2026-2108","name":"Malicious code in modelconftranslator (PyPI)","ecosystem":"pypi","package":"modelconftranslator","versions":["8.13.4"],"severity":"critical","source":"https://osv.dev/vulnerability/MAL-2026-2108"},
