@@ -1,7 +1,7 @@
 {
   "schema_version": "0.2.0",
   "_comment": "OSV malicious-packages MAL-* advisories for the pypi ecosystem (ossf/malicious-packages, mirrored via osv.dev). Auto-generated; do not hand-edit. Conversion via internal/osv (same as tools/osvcatalog).",
-  "_generated_utc": "2026-12-03T07:37:16Z",
+  "_generated_utc": "2026-12-04T14:57:41Z",
   "_source": "https://github.com/ossf/malicious-packages",
   "entries": [
     {"id":"MAL-2022-7421","name":"Malicious code in ascii2text (PyPI)","ecosystem":"pypi","package":"ascii2text","versions":["*"],"severity":"critical","source":"https://osv.dev/vulnerability/MAL-2022-7421"},
@@ -11201,9 +11201,13 @@
     {"id":"MAL-2026-20955","name":"Malicious code in reuquests (PyPI)","ecosystem":"pypi","package":"reuquests","versions":["2.28.2"],"severity":"critical","source":"https://osv.dev/vulnerability/MAL-2026-20955"},
     {"id":"MAL-2026-21000","name":"Malicious code in calculates (PyPI)","ecosystem":"pypi","package":"calculates","versions":["1.0.1","1.0.2"],"severity":"critical","source":"https://osv.dev/vulnerability/MAL-2026-21000"},
     {"id":"MAL-2026-21001","name":"Malicious code in pylithium (PyPI)","ecosystem":"pypi","package":"pylithium","versions":["0.0.1","0.0.2","0.1.0","1.0.1"],"severity":"critical","source":"https://osv.dev/vulnerability/MAL-2026-21001"},
+    {"id":"MAL-2026-21038","name":"Malicious code in ghraphy (PyPI)","ecosystem":"pypi","package":"ghraphy","versions":["1.0.1","1.0.2","1.0.3","1.0.5"],"severity":"critical","source":"https://osv.dev/vulnerability/MAL-2026-21038"},
+    {"id":"MAL-2026-21039","name":"Malicious code in update-packages (PyPI)","ecosystem":"pypi","package":"update-packages","versions":["1.0.1"],"severity":"critical","source":"https://osv.dev/vulnerability/MAL-2026-21039"},
+    {"id":"MAL-2026-21051","name":"Malicious code in modern-csv (PyPI)","ecosystem":"pypi","package":"modern-csv","versions":["0.1.0","0.5.0"],"severity":"critical","source":"https://osv.dev/vulnerability/MAL-2026-21051"},
     {"id":"MAL-2026-2106","name":"Malicious code in dmclc (PyPI)","ecosystem":"pypi","package":"dmclc","versions":["2.1.0","2.1.1","2.1.10","2.1.2","2.1.3","2.1.5","2.1.6","2.1.7","2.1.9"],"severity":"critical","source":"https://osv.dev/vulnerability/MAL-2026-2106"},
     {"id":"MAL-2026-2107","name":"Malicious code in financial-crimes-general-utils (PyPI)","ecosystem":"pypi","package":"financial-crimes-general-utils","versions":["3.9.12"],"severity":"critical","source":"https://osv.dev/vulnerability/MAL-2026-2107"},
     {"id":"MAL-2026-2108","name":"Malicious code in modelconftranslator (PyPI)","ecosystem":"pypi","package":"modelconftranslator","versions":["8.13.4"],"severity":"critical","source":"https://osv.dev/vulnerability/MAL-2026-2108"},
+    {"id":"MAL-2026-21086","name":"Malicious code in saql4l (PyPI)","ecosystem":"pypi","package":"saql4l","versions":["1.0.5","1.1.0","1.1.1","1.1.3"],"severity":"critical","source":"https://osv.dev/vulnerability/MAL-2026-21086"},
     {"id":"MAL-2026-2109","name":"Malicious code in pyregions-snowflake (PyPI)","ecosystem":"pypi","package":"pyregions-snowflake","versions":["3.9.1","3.9.10","3.9.2","3.9.4","3.9.5","3.9.6","3.9.7","3.9.8","3.9.9"],"severity":"critical","source":"https://osv.dev/vulnerability/MAL-2026-2109"},
     {"id":"MAL-2026-2112","name":"Malicious code in apply-hive-table (PyPI)","ecosystem":"pypi","package":"apply-hive-table","versions":["3.1.4","3.1.5"],"severity":"critical","source":"https://osv.dev/vulnerability/MAL-2026-2112"},
     {"id":"MAL-2026-2113","name":"Malicious code in gcpipwrap (PyPI)","ecosystem":"pypi","package":"gcpipwrap","versions":["0.1.2","0.1.3","0.1.5","0.1.6","0.1.7","0.1.8","0.1.9"],"severity":"critical","source":"https://osv.dev/vulnerability/MAL-2026-2113"},
