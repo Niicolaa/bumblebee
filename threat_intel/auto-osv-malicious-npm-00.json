@@ -1,7 +1,7 @@
 {
   "schema_version": "0.2.0",
   "_comment": "OSV malicious-packages MAL-* advisories for the npm ecosystem (ossf/malicious-packages, mirrored via osv.dev). Auto-generated; do not hand-edit. Conversion via internal/osv (same as tools/osvcatalog). (shard 1/4, partitioned by FNV32(package) % 4)",
-  "_generated_utc": "2026-12-04T14:57:38Z",
+  "_generated_utc": "2026-12-05T15:43:50Z",
   "_source": "https://github.com/ossf/malicious-packages",
   "entries": [
     {"id":"MAL-2021-2","name":"Malicious code in dbp-polyfills (npm)","ecosystem":"npm","package":"dbp-polyfills","versions":["*"],"severity":"critical","source":"https://osv.dev/vulnerability/MAL-2021-2"},
@@ -54729,6 +54729,7 @@
     {"id":"MAL-2026-21129","name":"Malicious code in farplotzy (npm)","ecosystem":"npm","package":"farplotzy","versions":["0.1.0","1.0.1"],"severity":"critical","source":"https://osv.dev/vulnerability/MAL-2026-21129"},
     {"id":"MAL-2026-21135","name":"Malicious code in dowload_ebok_1999_aftensang_by_gunnar_staalesen_7zfmh (npm)","ecosystem":"npm","package":"dowload_ebok_1999_aftensang_by_gunnar_staalesen_7zfmh","versions":["*"],"severity":"critical","source":"https://osv.dev/vulnerability/MAL-2026-21135"},
     {"id":"MAL-2026-21137","name":"Malicious code in dowload_ebok_diario_do_amor_inteligente_by_renato_cardoso_cristiane_cardoso_937jf (npm)","ecosystem":"npm","package":"dowload_ebok_diario_do_amor_inteligente_by_renato_cardoso_cristiane_cardoso_937jf","versions":["*"],"severity":"critical","source":"https://osv.dev/vulnerability/MAL-2026-21137"},
+    {"id":"MAL-2026-21146","name":"Malicious code in velnoric-schema-weaver (npm)","ecosystem":"npm","package":"velnoric-schema-weaver","versions":["*"],"severity":"critical","source":"https://osv.dev/vulnerability/MAL-2026-21146"},
     {"id":"MAL-2026-2126","name":"Malicious code in agoda-dep-confusion (npm)","ecosystem":"npm","package":"agoda-dep-confusion","versions":["*"],"severity":"critical","source":"https://osv.dev/vulnerability/MAL-2026-2126"},
     {"id":"MAL-2026-2128","name":"Malicious code in express-session-vailidator (npm)","ecosystem":"npm","package":"express-session-vailidator","versions":["*"],"severity":"critical","source":"https://osv.dev/vulnerability/MAL-2026-2128"},
     {"id":"MAL-2026-2133","name":"Malicious code in server-fpti (npm)","ecosystem":"npm","package":"server-fpti","versions":["*"],"severity":"critical","source":"https://osv.dev/vulnerability/MAL-2026-2133"},

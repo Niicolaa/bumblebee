@@ -1,7 +1,7 @@
 {
   "schema_version": "0.2.0",
   "_comment": "OSV malicious-packages MAL-* advisories for the npm ecosystem (ossf/malicious-packages, mirrored via osv.dev). Auto-generated; do not hand-edit. Conversion via internal/osv (same as tools/osvcatalog). (shard 3/4, partitioned by FNV32(package) % 4)",
-  "_generated_utc": "2026-12-04T14:57:38Z",
+  "_generated_utc": "2026-12-05T15:43:50Z",
   "_source": "https://github.com/ossf/malicious-packages",
   "entries": [
     {"id":"MAL-2021-3","name":"Malicious code in digital-marketing-client (npm)","ecosystem":"npm","package":"digital-marketing-client","versions":["*"],"severity":"critical","source":"https://osv.dev/vulnerability/MAL-2021-3"},
@@ -55119,6 +55119,7 @@
     {"id":"MAL-2026-21140","name":"Malicious code in dowload_ebok_memory_man_by_david_baldacci_w55ze (npm)","ecosystem":"npm","package":"dowload_ebok_memory_man_by_david_baldacci_w55ze","versions":["*"],"severity":"critical","source":"https://osv.dev/vulnerability/MAL-2026-21140"},
     {"id":"MAL-2026-21142","name":"Malicious code in dowload_ebok_quien_domina_el_mundo_by_noam_chomsky_vbwee (npm)","ecosystem":"npm","package":"dowload_ebok_quien_domina_el_mundo_by_noam_chomsky_vbwee","versions":["*"],"severity":"critical","source":"https://osv.dev/vulnerability/MAL-2026-21142"},
     {"id":"MAL-2026-21143","name":"Malicious code in dowload_ebok_the_wicked_horse_1_wicked_fall_by_sawyer_bennett_pr7v6 (npm)","ecosystem":"npm","package":"dowload_ebok_the_wicked_horse_1_wicked_fall_by_sawyer_bennett_pr7v6","versions":["*"],"severity":"critical","source":"https://osv.dev/vulnerability/MAL-2026-21143"},
+    {"id":"MAL-2026-21145","name":"Malicious code in @travaxis/travaxis-motion-engine (npm)","ecosystem":"npm","package":"@travaxis/travaxis-motion-engine","versions":["*"],"severity":"critical","source":"https://osv.dev/vulnerability/MAL-2026-21145"},
     {"id":"MAL-2026-212","name":"Malicious code in lyonscg (npm)","ecosystem":"npm","package":"lyonscg","versions":["*"],"severity":"critical","source":"https://osv.dev/vulnerability/MAL-2026-212"},
     {"id":"MAL-2026-2123","name":"Malicious code in yelp-mobile-site-common (npm)","ecosystem":"npm","package":"yelp-mobile-site-common","versions":["99.0.0"],"severity":"critical","source":"https://osv.dev/vulnerability/MAL-2026-2123"},
     {"id":"MAL-2026-2130","name":"Malicious code in fancode-web-app (npm)","ecosystem":"npm","package":"fancode-web-app","versions":["99.0.0","99.0.38"],"severity":"critical","source":"https://osv.dev/vulnerability/MAL-2026-2130"},
