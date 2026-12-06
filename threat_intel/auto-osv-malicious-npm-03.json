@@ -1,7 +1,7 @@
 {
   "schema_version": "0.2.0",
   "_comment": "OSV malicious-packages MAL-* advisories for the npm ecosystem (ossf/malicious-packages, mirrored via osv.dev). Auto-generated; do not hand-edit. Conversion via internal/osv (same as tools/osvcatalog). (shard 4/4, partitioned by FNV32(package) % 4)",
-  "_generated_utc": "2026-12-04T14:57:38Z",
+  "_generated_utc": "2026-12-06T15:45:02Z",
   "_source": "https://github.com/ossf/malicious-packages",
   "entries": [
     {"id":"MAL-2021-1","name":"Malicious code in cxp-jquery (npm)","ecosystem":"npm","package":"cxp-jquery","versions":["*"],"severity":"critical","source":"https://osv.dev/vulnerability/MAL-2021-1"},
@@ -54737,6 +54737,8 @@
     {"id":"MAL-2026-21113","name":"Malicious code in zwplayer-react-sl (npm)","ecosystem":"npm","package":"zwplayer-react-sl","versions":["*"],"severity":"critical","source":"https://osv.dev/vulnerability/MAL-2026-21113"},
     {"id":"MAL-2026-21116","name":"Malicious code in classnames-sub-folk (npm)","ecosystem":"npm","package":"classnames-sub-folk","versions":["*"],"severity":"critical","source":"https://osv.dev/vulnerability/MAL-2026-21116"},
     {"id":"MAL-2026-21120","name":"Malicious code in logs-dump (npm)","ecosystem":"npm","package":"logs-dump","versions":["*"],"severity":"critical","source":"https://osv.dev/vulnerability/MAL-2026-21120"},
+    {"id":"MAL-2026-21160","name":"Malicious code in wyverent (npm)","ecosystem":"npm","package":"wyverent","versions":["99.0.0"],"severity":"critical","source":"https://osv.dev/vulnerability/MAL-2026-21160"},
+    {"id":"MAL-2026-21161","name":"Malicious code in @triflarefox/rc-miner (npm)","ecosystem":"npm","package":"@triflarefox/rc-miner","versions":["1.0.0"],"severity":"critical","source":"https://osv.dev/vulnerability/MAL-2026-21161"},
     {"id":"MAL-2026-2127","name":"Malicious code in agoda-test-poc (npm)","ecosystem":"npm","package":"agoda-test-poc","versions":["*"],"severity":"critical","source":"https://osv.dev/vulnerability/MAL-2026-2127"},
     {"id":"MAL-2026-2132","name":"Malicious code in sbx-mask (npm)","ecosystem":"npm","package":"sbx-mask","versions":["1.0.0","1.0.1","1.0.2"],"severity":"critical","source":"https://osv.dev/vulnerability/MAL-2026-2132"},
     {"id":"MAL-2026-2136","name":"Malicious code in yelp-react-component-rating (npm)","ecosystem":"npm","package":"yelp-react-component-rating","versions":["*"],"severity":"critical","source":"https://osv.dev/vulnerability/MAL-2026-2136"},

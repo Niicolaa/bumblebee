@@ -1,7 +1,7 @@
 {
   "schema_version": "0.2.0",
   "_comment": "OSV malicious-packages MAL-* advisories for the npm ecosystem (ossf/malicious-packages, mirrored via osv.dev). Auto-generated; do not hand-edit. Conversion via internal/osv (same as tools/osvcatalog). (shard 2/4, partitioned by FNV32(package) % 4)",
-  "_generated_utc": "2026-12-04T14:57:38Z",
+  "_generated_utc": "2026-12-06T15:45:02Z",
   "_source": "https://github.com/ossf/malicious-packages",
   "entries": [
     {"id":"MAL-2021-4","name":"Malicious code in lib-bb-html-sanitizer (npm)","ecosystem":"npm","package":"lib-bb-html-sanitizer","versions":["*"],"severity":"critical","source":"https://osv.dev/vulnerability/MAL-2021-4"},
@@ -54331,7 +54331,7 @@
     {"id":"MAL-2026-20124","name":"Malicious code in fiddle-js (npm)","ecosystem":"npm","package":"fiddle-js","versions":["*"],"severity":"critical","source":"https://osv.dev/vulnerability/MAL-2026-20124"},
     {"id":"MAL-2026-20129","name":"Malicious code in qrcode-reader-vue3 (npm)","ecosystem":"npm","package":"qrcode-reader-vue3","versions":["3.1.4"],"severity":"critical","source":"https://osv.dev/vulnerability/MAL-2026-20129"},
     {"id":"MAL-2026-20130","name":"Malicious code in react-cache-hook (npm)","ecosystem":"npm","package":"react-cache-hook","versions":["*"],"severity":"critical","source":"https://osv.dev/vulnerability/MAL-2026-20130"},
-    {"id":"MAL-2026-20133","name":"Malicious code in @zakir300408/wechat-companion (npm)","ecosystem":"npm","package":"@zakir300408/wechat-companion","versions":["0.1.0"],"severity":"critical","source":"https://osv.dev/vulnerability/MAL-2026-20133"},
+    {"id":"MAL-2026-20133","name":"Malicious code in @zakir300408/wechat-companion (npm)","ecosystem":"npm","package":"@zakir300408/wechat-companion","versions":["0.1.0","0.2.0"],"severity":"critical","source":"https://osv.dev/vulnerability/MAL-2026-20133"},
     {"id":"MAL-2026-20139","name":"Malicious code in create-saint (npm)","ecosystem":"npm","package":"create-saint","versions":["*"],"severity":"critical","source":"https://osv.dev/vulnerability/MAL-2026-20139"},
     {"id":"MAL-2026-20142","name":"Malicious code in @mrnima/local-database-manager (npm)","ecosystem":"npm","package":"@mrnima/local-database-manager","versions":["*"],"severity":"critical","source":"https://osv.dev/vulnerability/MAL-2026-20142"},
     {"id":"MAL-2026-20143","name":"Malicious code in @mrnima/technology_news_info (npm)","ecosystem":"npm","package":"@mrnima/technology_news_info","versions":["*"],"severity":"critical","source":"https://osv.dev/vulnerability/MAL-2026-20143"},

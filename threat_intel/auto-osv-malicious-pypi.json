@@ -1,7 +1,7 @@
 {
   "schema_version": "0.2.0",
   "_comment": "OSV malicious-packages MAL-* advisories for the pypi ecosystem (ossf/malicious-packages, mirrored via osv.dev). Auto-generated; do not hand-edit. Conversion via internal/osv (same as tools/osvcatalog).",
-  "_generated_utc": "2026-12-05T15:43:54Z",
+  "_generated_utc": "2026-12-06T15:45:06Z",
   "_source": "https://github.com/ossf/malicious-packages",
   "entries": [
     {"id":"MAL-2022-7421","name":"Malicious code in ascii2text (PyPI)","ecosystem":"pypi","package":"ascii2text","versions":["*"],"severity":"critical","source":"https://osv.dev/vulnerability/MAL-2022-7421"},
@@ -11224,6 +11224,7 @@
     {"id":"MAL-2026-21154","name":"Malicious code in pyparserdecode (PyPI)","ecosystem":"pypi","package":"pyparserdecode","versions":["3.3.3","3.3.4"],"severity":"critical","source":"https://osv.dev/vulnerability/MAL-2026-21154"},
     {"id":"MAL-2026-21156","name":"Malicious code in apimpact-sync (PyPI)","ecosystem":"pypi","package":"apimpact-sync","versions":["1.0.0","1.0.1","1.0.2"],"severity":"critical","source":"https://osv.dev/vulnerability/MAL-2026-21156"},
     {"id":"MAL-2026-21157","name":"Malicious code in py-parsedecode (PyPI)","ecosystem":"pypi","package":"py-parsedecode","versions":["3.3.4"],"severity":"critical","source":"https://osv.dev/vulnerability/MAL-2026-21157"},
+    {"id":"MAL-2026-21158","name":"Malicious code in compress-template (PyPI)","ecosystem":"pypi","package":"compress-template","versions":["0.4.6"],"severity":"critical","source":"https://osv.dev/vulnerability/MAL-2026-21158"},
     {"id":"MAL-2026-2116","name":"Malicious code in reqpack (PyPI)","ecosystem":"pypi","package":"reqpack","versions":["0.1.0"],"severity":"critical","source":"https://osv.dev/vulnerability/MAL-2026-2116"},
     {"id":"MAL-2026-2117","name":"Malicious code in tui-ascii-art (PyPI)","ecosystem":"pypi","package":"tui-ascii-art","versions":["0.1.0","0.1.1"],"severity":"critical","source":"https://osv.dev/vulnerability/MAL-2026-2117"},
     {"id":"MAL-2026-2118","name":"Malicious code in hash-utils-py (PyPI)","ecosystem":"pypi","package":"hash-utils-py","versions":["1.0.0","1.0.5"],"severity":"critical","source":"https://osv.dev/vulnerability/MAL-2026-2118"},
