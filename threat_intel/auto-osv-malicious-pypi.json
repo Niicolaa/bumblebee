@@ -1,7 +1,7 @@
 {
   "schema_version": "0.2.0",
   "_comment": "OSV malicious-packages MAL-* advisories for the pypi ecosystem (ossf/malicious-packages, mirrored via osv.dev). Auto-generated; do not hand-edit. Conversion via internal/osv (same as tools/osvcatalog).",
-  "_generated_utc": "2026-12-07T19:48:06Z",
+  "_generated_utc": "2026-12-08T18:40:05Z",
   "_source": "https://github.com/ossf/malicious-packages",
   "entries": [
     {"id":"MAL-2022-7421","name":"Malicious code in ascii2text (PyPI)","ecosystem":"pypi","package":"ascii2text","versions":["*"],"severity":"critical","source":"https://osv.dev/vulnerability/MAL-2022-7421"},
@@ -11252,6 +11252,8 @@
     {"id":"MAL-2026-2151","name":"Malicious code in tap-wordpress (PyPI)","ecosystem":"pypi","package":"tap-wordpress","versions":["99.0.0"],"severity":"critical","source":"https://osv.dev/vulnerability/MAL-2026-2151"},
     {"id":"MAL-2026-2152","name":"Malicious code in target-iceberg (PyPI)","ecosystem":"pypi","package":"target-iceberg","versions":["99.0.0"],"severity":"critical","source":"https://osv.dev/vulnerability/MAL-2026-2152"},
     {"id":"MAL-2026-2158","name":"Malicious code in torchunmix (PyPI)","ecosystem":"pypi","package":"torchunmix","versions":["0.2"],"severity":"critical","source":"https://osv.dev/vulnerability/MAL-2026-2158"},
+    {"id":"MAL-2026-21599","name":"Malicious code in personals (PyPI)","ecosystem":"pypi","package":"personals","versions":["1.1.1"],"severity":"critical","source":"https://osv.dev/vulnerability/MAL-2026-21599"},
+    {"id":"MAL-2026-21600","name":"Malicious code in weex-mcp (PyPI)","ecosystem":"pypi","package":"weex-mcp","versions":["0.1.0","0.1.1"],"severity":"critical","source":"https://osv.dev/vulnerability/MAL-2026-21600"},
     {"id":"MAL-2026-2170","name":"Malicious code in fairness-bias (PyPI)","ecosystem":"pypi","package":"fairness-bias","versions":["99.0.0"],"severity":"critical","source":"https://osv.dev/vulnerability/MAL-2026-2170"},
     {"id":"MAL-2026-2171","name":"Malicious code in globally (PyPI)","ecosystem":"pypi","package":"globally","versions":["99.0.0"],"severity":"critical","source":"https://osv.dev/vulnerability/MAL-2026-2171"},
     {"id":"MAL-2026-2172","name":"Malicious code in v2-8-3 (PyPI)","ecosystem":"pypi","package":"v2-8-3","versions":["99.0.0"],"severity":"critical","source":"https://osv.dev/vulnerability/MAL-2026-2172"},
