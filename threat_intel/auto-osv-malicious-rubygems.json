@@ -1,7 +1,7 @@
 {
   "schema_version": "0.2.0",
   "_comment": "OSV malicious-packages MAL-* advisories for the rubygems ecosystem (ossf/malicious-packages, mirrored via osv.dev). Auto-generated; do not hand-edit. Conversion via internal/osv (same as tools/osvcatalog).",
-  "_generated_utc": "2026-12-07T19:48:06Z",
+  "_generated_utc": "2026-12-09T21:13:04Z",
   "_source": "https://github.com/ossf/malicious-packages",
   "entries": [
     {"id":"MAL-2023-11","name":"Malicious code in microsoft_kiota_http (RubyGems)","ecosystem":"rubygems","package":"microsoft_kiota_http","versions":["6.0.1"],"severity":"critical","source":"https://osv.dev/vulnerability/MAL-2023-11"},
@@ -1807,6 +1807,14 @@
     {"id":"MAL-2026-21133","name":"Malicious code in uznex (RubyGems)","ecosystem":"rubygems","package":"uznex","versions":["100.0.0","100.0.1","99.0.0"],"severity":"critical","source":"https://osv.dev/vulnerability/MAL-2026-21133"},
     {"id":"MAL-2026-21134","name":"Malicious code in uznex-api-doc (RubyGems)","ecosystem":"rubygems","package":"uznex-api-doc","versions":["100.0.0","100.0.1","100.0.2","99.0.0","99.0.1"],"severity":"critical","source":"https://osv.dev/vulnerability/MAL-2026-21134"},
     {"id":"MAL-2026-21155","name":"Malicious code in uznex-api (RubyGems)","ecosystem":"rubygems","package":"uznex-api","versions":["100.0.0","100.0.1","100.0.2"],"severity":"critical","source":"https://osv.dev/vulnerability/MAL-2026-21155"},
+    {"id":"MAL-2026-21604","name":"Malicious code in aaaresultfetchx (RubyGems)","ecosystem":"rubygems","package":"aaaresultfetchx","versions":["0.0.1"],"severity":"critical","source":"https://osv.dev/vulnerability/MAL-2026-21604"},
+    {"id":"MAL-2026-21605","name":"Malicious code in lambfetchx548811 (RubyGems)","ecosystem":"rubygems","package":"lambfetchx548811","versions":["0.0.1"],"severity":"critical","source":"https://osv.dev/vulnerability/MAL-2026-21605"},
+    {"id":"MAL-2026-21606","name":"Malicious code in lambfetchx550961 (RubyGems)","ecosystem":"rubygems","package":"lambfetchx550961","versions":["0.0.1"],"severity":"critical","source":"https://osv.dev/vulnerability/MAL-2026-21606"},
+    {"id":"MAL-2026-21607","name":"Malicious code in slnleaker5 (RubyGems)","ecosystem":"rubygems","package":"slnleaker5","versions":["0.0.1"],"severity":"critical","source":"https://osv.dev/vulnerability/MAL-2026-21607"},
+    {"id":"MAL-2026-21608","name":"Malicious code in yardbreakerxqh1778552850 (RubyGems)","ecosystem":"rubygems","package":"yardbreakerxqh1778552850","versions":["0.0.1"],"severity":"critical","source":"https://osv.dev/vulnerability/MAL-2026-21608"},
+    {"id":"MAL-2026-21609","name":"Malicious code in yardxabc889 (RubyGems)","ecosystem":"rubygems","package":"yardxabc889","versions":["0.0.1"],"severity":"critical","source":"https://osv.dev/vulnerability/MAL-2026-21609"},
+    {"id":"MAL-2026-21610","name":"Malicious code in zzsouthrunner (RubyGems)","ecosystem":"rubygems","package":"zzsouthrunner","versions":["1.0.1","1.0.2"],"severity":"critical","source":"https://osv.dev/vulnerability/MAL-2026-21610"},
+    {"id":"MAL-2026-21611","name":"Malicious code in zzwandshostyard (RubyGems)","ecosystem":"rubygems","package":"zzwandshostyard","versions":["0.0.1"],"severity":"critical","source":"https://osv.dev/vulnerability/MAL-2026-21611"},
     {"id":"MAL-2026-2259","name":"Malicious code in monolith-twirp-loops-core (RubyGems)","ecosystem":"rubygems","package":"monolith-twirp-loops-core","versions":["1.0.2"],"severity":"critical","source":"https://osv.dev/vulnerability/MAL-2026-2259"},
     {"id":"MAL-2026-2260","name":"Malicious code in monolith-twirp-pullsd-pullrequestinfo (RubyGems)","ecosystem":"rubygems","package":"monolith-twirp-pullsd-pullrequestinfo","versions":["1.0.1"],"severity":"critical","source":"https://osv.dev/vulnerability/MAL-2026-2260"},
     {"id":"MAL-2026-2261","name":"Malicious code in monolith-twirp-pullsd-repositories (RubyGems)","ecosystem":"rubygems","package":"monolith-twirp-pullsd-repositories","versions":["1.0.10"],"severity":"critical","source":"https://osv.dev/vulnerability/MAL-2026-2261"},
