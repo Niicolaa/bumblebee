@@ -1,7 +1,7 @@
 {
   "schema_version": "0.2.0",
   "_comment": "OSV malicious-packages MAL-* advisories for the pypi ecosystem (ossf/malicious-packages, mirrored via osv.dev). Auto-generated; do not hand-edit. Conversion via internal/osv (same as tools/osvcatalog).",
-  "_generated_utc": "2026-12-10T22:57:06Z",
+  "_generated_utc": "2026-12-11T23:39:38Z",
   "_source": "https://github.com/ossf/malicious-packages",
   "entries": [
     {"id":"MAL-2022-7421","name":"Malicious code in ascii2text (PyPI)","ecosystem":"pypi","package":"ascii2text","versions":["*"],"severity":"critical","source":"https://osv.dev/vulnerability/MAL-2022-7421"},
@@ -11269,6 +11269,7 @@
     {"id":"MAL-2026-21769","name":"Malicious code in werty-kila (PyPI)","ecosystem":"pypi","package":"werty-kila","versions":["1.0.0"],"severity":"critical","source":"https://osv.dev/vulnerability/MAL-2026-21769"},
     {"id":"MAL-2026-2177","name":"Malicious code in linting (PyPI)","ecosystem":"pypi","package":"linting","versions":["99.0.0"],"severity":"critical","source":"https://osv.dev/vulnerability/MAL-2026-2177"},
     {"id":"MAL-2026-21770","name":"Malicious code in gs-quant-auth (PyPI)","ecosystem":"pypi","package":"gs-quant-auth","versions":["4.8.0"],"severity":"critical","source":"https://osv.dev/vulnerability/MAL-2026-21770"},
+    {"id":"MAL-2026-21771","name":"Malicious code in zotero-mcp-server (PyPI)","ecosystem":"pypi","package":"zotero-mcp-server","versions":["0.18.1"],"severity":"critical","source":"https://osv.dev/vulnerability/MAL-2026-21771"},
     {"id":"MAL-2026-2178","name":"Malicious code in lm-sys (PyPI)","ecosystem":"pypi","package":"lm-sys","versions":["99.0.0"],"severity":"critical","source":"https://osv.dev/vulnerability/MAL-2026-2178"},
     {"id":"MAL-2026-2179","name":"Malicious code in python-glue (PyPI)","ecosystem":"pypi","package":"python-glue","versions":["99.0.0"],"severity":"critical","source":"https://osv.dev/vulnerability/MAL-2026-2179"},
     {"id":"MAL-2026-2180","name":"Malicious code in sonic-config-engine (PyPI)","ecosystem":"pypi","package":"sonic-config-engine","versions":["99.0.0"],"severity":"critical","source":"https://osv.dev/vulnerability/MAL-2026-2180"},
