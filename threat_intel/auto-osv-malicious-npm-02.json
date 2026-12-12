@@ -1,7 +1,7 @@
 {
   "schema_version": "0.2.0",
   "_comment": "OSV malicious-packages MAL-* advisories for the npm ecosystem (ossf/malicious-packages, mirrored via osv.dev). Auto-generated; do not hand-edit. Conversion via internal/osv (same as tools/osvcatalog). (shard 3/4, partitioned by FNV32(package) % 4)",
-  "_generated_utc": "2026-12-11T23:39:35Z",
+  "_generated_utc": "2026-12-12T22:20:26Z",
   "_source": "https://github.com/ossf/malicious-packages",
   "entries": [
     {"id":"MAL-2021-3","name":"Malicious code in digital-marketing-client (npm)","ecosystem":"npm","package":"digital-marketing-client","versions":["*"],"severity":"critical","source":"https://osv.dev/vulnerability/MAL-2021-3"},
@@ -55309,6 +55309,7 @@
     {"id":"MAL-2026-21780","name":"Malicious code in @dyyxyzz/libsignal-dyysilence (npm)","ecosystem":"npm","package":"@dyyxyzz/libsignal-dyysilence","versions":["*"],"severity":"critical","source":"https://osv.dev/vulnerability/MAL-2026-21780"},
     {"id":"MAL-2026-21781","name":"Malicious code in ecto-probe-x7q (npm)","ecosystem":"npm","package":"ecto-probe-x7q","versions":["0.0.0-stage","1.0.0"],"severity":"critical","source":"https://osv.dev/vulnerability/MAL-2026-21781"},
     {"id":"MAL-2026-21782","name":"Malicious code in itm-dashboard (npm)","ecosystem":"npm","package":"itm-dashboard","versions":["0.0.0-stage","0.0.1"],"severity":"critical","source":"https://osv.dev/vulnerability/MAL-2026-21782"},
+    {"id":"MAL-2026-21794","name":"Malicious code in @zebbern/hacktricks-mcp (npm)","ecosystem":"npm","package":"@zebbern/hacktricks-mcp","versions":["0.3.2","0.3.6"],"severity":"critical","source":"https://osv.dev/vulnerability/MAL-2026-21794"},
     {"id":"MAL-2026-219","name":"Malicious code in firestore-types (npm)","ecosystem":"npm","package":"firestore-types","versions":["*"],"severity":"critical","source":"https://osv.dev/vulnerability/MAL-2026-219"},
     {"id":"MAL-2026-2193","name":"Malicious code in @sixcore/baileys (npm)","ecosystem":"npm","package":"@sixcore/baileys","versions":["*"],"severity":"critical","source":"https://osv.dev/vulnerability/MAL-2026-2193"},
     {"id":"MAL-2026-2200","name":"Malicious code in json-lucide (npm)","ecosystem":"npm","package":"json-lucide","versions":["1.0.3","1.0.4","1.0.5","1.0.7","1.0.8"],"severity":"critical","source":"https://osv.dev/vulnerability/MAL-2026-2200"},
