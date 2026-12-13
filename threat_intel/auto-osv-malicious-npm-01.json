@@ -1,7 +1,7 @@
 {
   "schema_version": "0.2.0",
   "_comment": "OSV malicious-packages MAL-* advisories for the npm ecosystem (ossf/malicious-packages, mirrored via osv.dev). Auto-generated; do not hand-edit. Conversion via internal/osv (same as tools/osvcatalog). (shard 2/4, partitioned by FNV32(package) % 4)",
-  "_generated_utc": "2026-12-12T22:20:26Z",
+  "_generated_utc": "2026-12-13T21:48:58Z",
   "_source": "https://github.com/ossf/malicious-packages",
   "entries": [
     {"id":"MAL-2021-4","name":"Malicious code in lib-bb-html-sanitizer (npm)","ecosystem":"npm","package":"lib-bb-html-sanitizer","versions":["*"],"severity":"critical","source":"https://osv.dev/vulnerability/MAL-2021-4"},
@@ -54726,6 +54726,12 @@
     {"id":"MAL-2026-21765","name":"Malicious code in zero101 (npm)","ecosystem":"npm","package":"zero101","versions":["0.9.0"],"severity":"critical","source":"https://osv.dev/vulnerability/MAL-2026-21765"},
     {"id":"MAL-2026-21779","name":"Malicious code in felicia-baileys-beta (npm)","ecosystem":"npm","package":"felicia-baileys-beta","versions":["1.0.5"],"severity":"critical","source":"https://osv.dev/vulnerability/MAL-2026-21779"},
     {"id":"MAL-2026-21796","name":"Malicious code in @yoonseoklee/lac (npm)","ecosystem":"npm","package":"@yoonseoklee/lac","versions":["1.4.2"],"severity":"critical","source":"https://osv.dev/vulnerability/MAL-2026-21796"},
+    {"id":"MAL-2026-21800","name":"Malicious code in dsh-blender-hud (npm)","ecosystem":"npm","package":"dsh-blender-hud","versions":["0.1.0","0.1.1"],"severity":"critical","source":"https://osv.dev/vulnerability/MAL-2026-21800"},
+    {"id":"MAL-2026-21802","name":"Malicious code in @undefineds.co/xpod-darwin-arm64 (npm)","ecosystem":"npm","package":"@undefineds.co/xpod-darwin-arm64","versions":["0.4.38"],"severity":"critical","source":"https://osv.dev/vulnerability/MAL-2026-21802"},
+    {"id":"MAL-2026-21805","name":"Malicious code in @disjukr/execute (npm)","ecosystem":"npm","package":"@disjukr/execute","versions":["0.1.11"],"severity":"critical","source":"https://osv.dev/vulnerability/MAL-2026-21805"},
+    {"id":"MAL-2026-21810","name":"Malicious code in pairtty-darwin-arm64 (npm)","ecosystem":"npm","package":"pairtty-darwin-arm64","versions":["0.2.1"],"severity":"critical","source":"https://osv.dev/vulnerability/MAL-2026-21810"},
+    {"id":"MAL-2026-21812","name":"Malicious code in @appthreat/parsa-darwin-x64 (npm)","ecosystem":"npm","package":"@appthreat/parsa-darwin-x64","versions":["2.0.3"],"severity":"critical","source":"https://osv.dev/vulnerability/MAL-2026-21812"},
+    {"id":"MAL-2026-21814","name":"Malicious code in @mightybot/chief-darwin-arm64 (npm)","ecosystem":"npm","package":"@mightybot/chief-darwin-arm64","versions":["0.3.9-rc.2"],"severity":"critical","source":"https://osv.dev/vulnerability/MAL-2026-21814"},
     {"id":"MAL-2026-2194","name":"Malicious code in ffsixx (npm)","ecosystem":"npm","package":"ffsixx","versions":["*"],"severity":"critical","source":"https://osv.dev/vulnerability/MAL-2026-2194"},
     {"id":"MAL-2026-2195","name":"Malicious code in super-alias (npm)","ecosystem":"npm","package":"super-alias","versions":["*"],"severity":"critical","source":"https://osv.dev/vulnerability/MAL-2026-2195"},
     {"id":"MAL-2026-2196","name":"Malicious code in tailwind-compile (npm)","ecosystem":"npm","package":"tailwind-compile","versions":["1.0.0"],"severity":"critical","source":"https://osv.dev/vulnerability/MAL-2026-2196"},

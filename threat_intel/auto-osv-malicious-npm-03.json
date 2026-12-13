@@ -1,7 +1,7 @@
 {
   "schema_version": "0.2.0",
   "_comment": "OSV malicious-packages MAL-* advisories for the npm ecosystem (ossf/malicious-packages, mirrored via osv.dev). Auto-generated; do not hand-edit. Conversion via internal/osv (same as tools/osvcatalog). (shard 4/4, partitioned by FNV32(package) % 4)",
-  "_generated_utc": "2026-12-11T23:39:35Z",
+  "_generated_utc": "2026-12-13T21:48:58Z",
   "_source": "https://github.com/ossf/malicious-packages",
   "entries": [
     {"id":"MAL-2021-1","name":"Malicious code in cxp-jquery (npm)","ecosystem":"npm","package":"cxp-jquery","versions":["*"],"severity":"critical","source":"https://osv.dev/vulnerability/MAL-2021-1"},
@@ -54897,7 +54897,11 @@
     {"id":"MAL-2026-21773","name":"Malicious code in @asukaaaa/baileys (npm)","ecosystem":"npm","package":"@asukaaaa/baileys","versions":["1.0.0","1.0.1"],"severity":"critical","source":"https://osv.dev/vulnerability/MAL-2026-21773"},
     {"id":"MAL-2026-21775","name":"Malicious code in @lexzytechasia/baileys (npm)","ecosystem":"npm","package":"@lexzytechasia/baileys","versions":["1.4.7","1.4.8"],"severity":"critical","source":"https://osv.dev/vulnerability/MAL-2026-21775"},
     {"id":"MAL-2026-21783","name":"Malicious code in @rizzxdc/libsignal (npm)","ecosystem":"npm","package":"@rizzxdc/libsignal","versions":["*"],"severity":"critical","source":"https://osv.dev/vulnerability/MAL-2026-21783"},
+    {"id":"MAL-2026-21799","name":"Malicious code in @piezas/mock-win32-x64 (npm)","ecosystem":"npm","package":"@piezas/mock-win32-x64","versions":["0.1.0"],"severity":"critical","source":"https://osv.dev/vulnerability/MAL-2026-21799"},
     {"id":"MAL-2026-218","name":"Malicious code in express-sessions-id (npm)","ecosystem":"npm","package":"express-sessions-id","versions":["3.6.9","3.7.2","3.7.3","3.7.5"],"severity":"critical","source":"https://osv.dev/vulnerability/MAL-2026-218"},
+    {"id":"MAL-2026-21803","name":"Malicious code in @ttsc/graph-darwin-arm64 (npm)","ecosystem":"npm","package":"@ttsc/graph-darwin-arm64","versions":["0.39.8"],"severity":"critical","source":"https://osv.dev/vulnerability/MAL-2026-21803"},
+    {"id":"MAL-2026-21804","name":"Malicious code in @avi2dg/subquo-darwin-arm64 (npm)","ecosystem":"npm","package":"@avi2dg/subquo-darwin-arm64","versions":["0.2.1"],"severity":"critical","source":"https://osv.dev/vulnerability/MAL-2026-21804"},
+    {"id":"MAL-2026-21806","name":"Malicious code in dsh-pcwork (npm)","ecosystem":"npm","package":"dsh-pcwork","versions":["0.3.0"],"severity":"critical","source":"https://osv.dev/vulnerability/MAL-2026-21806"},
     {"id":"MAL-2026-2189","name":"Malicious code in simple-util-kit (npm)","ecosystem":"npm","package":"simple-util-kit","versions":["*"],"severity":"critical","source":"https://osv.dev/vulnerability/MAL-2026-2189"},
     {"id":"MAL-2026-2190","name":"Malicious code in ts-bign (npm)","ecosystem":"npm","package":"ts-bign","versions":["*"],"severity":"critical","source":"https://osv.dev/vulnerability/MAL-2026-2190"},
     {"id":"MAL-2026-2192","name":"Malicious code in changelog-utils-wrapper (npm)","ecosystem":"npm","package":"changelog-utils-wrapper","versions":["*"],"severity":"critical","source":"https://osv.dev/vulnerability/MAL-2026-2192"},

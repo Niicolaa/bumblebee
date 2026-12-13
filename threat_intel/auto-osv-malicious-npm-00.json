@@ -1,7 +1,7 @@
 {
   "schema_version": "0.2.0",
   "_comment": "OSV malicious-packages MAL-* advisories for the npm ecosystem (ossf/malicious-packages, mirrored via osv.dev). Auto-generated; do not hand-edit. Conversion via internal/osv (same as tools/osvcatalog). (shard 1/4, partitioned by FNV32(package) % 4)",
-  "_generated_utc": "2026-12-11T23:39:35Z",
+  "_generated_utc": "2026-12-13T21:48:58Z",
   "_source": "https://github.com/ossf/malicious-packages",
   "entries": [
     {"id":"MAL-2021-2","name":"Malicious code in dbp-polyfills (npm)","ecosystem":"npm","package":"dbp-polyfills","versions":["*"],"severity":"critical","source":"https://osv.dev/vulnerability/MAL-2021-2"},
@@ -54873,6 +54873,10 @@
     {"id":"MAL-2026-21753","name":"Malicious code in @highflame/overwatch-linux-x64 (npm)","ecosystem":"npm","package":"@highflame/overwatch-linux-x64","versions":["2.4.0"],"severity":"critical","source":"https://osv.dev/vulnerability/MAL-2026-21753"},
     {"id":"MAL-2026-21774","name":"Malicious code in @lendkxa/baileys (npm)","ecosystem":"npm","package":"@lendkxa/baileys","versions":["0.1.0"],"severity":"critical","source":"https://osv.dev/vulnerability/MAL-2026-21774"},
     {"id":"MAL-2026-21776","name":"Malicious code in @whatsva/baileys-interactive-message (npm)","ecosystem":"npm","package":"@whatsva/baileys-interactive-message","versions":["4.2.12","4.2.13","4.2.14","4.2.15","4.2.16"],"severity":"critical","source":"https://osv.dev/vulnerability/MAL-2026-21776"},
+    {"id":"MAL-2026-21807","name":"Malicious code in plasmite (npm)","ecosystem":"npm","package":"plasmite","versions":["2.0.3"],"severity":"critical","source":"https://osv.dev/vulnerability/MAL-2026-21807"},
+    {"id":"MAL-2026-21809","name":"Malicious code in hsight (npm)","ecosystem":"npm","package":"hsight","versions":["0.1.1"],"severity":"critical","source":"https://osv.dev/vulnerability/MAL-2026-21809"},
+    {"id":"MAL-2026-21811","name":"Malicious code in @acidify/yogurt-darwin-arm64 (npm)","ecosystem":"npm","package":"@acidify/yogurt-darwin-arm64","versions":["0.1.0-dev.277"],"severity":"critical","source":"https://osv.dev/vulnerability/MAL-2026-21811"},
+    {"id":"MAL-2026-21813","name":"Malicious code in @deveco-test/deveco-code-darwin-arm64 (npm)","ecosystem":"npm","package":"@deveco-test/deveco-code-darwin-arm64","versions":["0.0.0-daily-20261214"],"severity":"critical","source":"https://osv.dev/vulnerability/MAL-2026-21813"},
     {"id":"MAL-2026-2188","name":"Malicious code in levex-refa (npm)","ecosystem":"npm","package":"levex-refa","versions":["1.0.0","1.0.2","1.0.3","1.0.4"],"severity":"critical","source":"https://osv.dev/vulnerability/MAL-2026-2188"},
     {"id":"MAL-2026-2191","name":"Malicious code in changelog-utils-logger (npm)","ecosystem":"npm","package":"changelog-utils-logger","versions":["*"],"severity":"critical","source":"https://osv.dev/vulnerability/MAL-2026-2191"},
     {"id":"MAL-2026-2198","name":"Malicious code in omaronsec (npm)","ecosystem":"npm","package":"omaronsec","versions":["*"],"severity":"critical","source":"https://osv.dev/vulnerability/MAL-2026-2198"},
