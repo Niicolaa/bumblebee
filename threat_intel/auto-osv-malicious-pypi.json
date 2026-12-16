@@ -1,7 +1,7 @@
 {
   "schema_version": "0.2.0",
   "_comment": "OSV malicious-packages MAL-* advisories for the pypi ecosystem (ossf/malicious-packages, mirrored via osv.dev). Auto-generated; do not hand-edit. Conversion via internal/osv (same as tools/osvcatalog).",
-  "_generated_utc": "2026-12-15T01:59:06Z",
+  "_generated_utc": "2026-12-16T02:25:54Z",
   "_source": "https://github.com/ossf/malicious-packages",
   "entries": [
     {"id":"MAL-2022-7421","name":"Malicious code in ascii2text (PyPI)","ecosystem":"pypi","package":"ascii2text","versions":["*"],"severity":"critical","source":"https://osv.dev/vulnerability/MAL-2022-7421"},
@@ -11285,6 +11285,8 @@
     {"id":"MAL-2026-2185","name":"Malicious code in hy-api-utilities (PyPI)","ecosystem":"pypi","package":"hy-api-utilities","versions":["0.2.10"],"severity":"critical","source":"https://osv.dev/vulnerability/MAL-2026-2185"},
     {"id":"MAL-2026-2186","name":"Malicious code in vision-service-python-client (PyPI)","ecosystem":"pypi","package":"vision-service-python-client","versions":["0.3.61"],"severity":"critical","source":"https://osv.dev/vulnerability/MAL-2026-2186"},
     {"id":"MAL-2026-2187","name":"Malicious code in vision-service-python-client-internal (PyPI)","ecosystem":"pypi","package":"vision-service-python-client-internal","versions":["0.0.1","0.3.156"],"severity":"critical","source":"https://osv.dev/vulnerability/MAL-2026-2187"},
+    {"id":"MAL-2026-21911","name":"Malicious code in asyn-scan (PyPI)","ecosystem":"pypi","package":"asyn-scan","versions":["1.4.0","1.4.1","1.4.2","1.4.3"],"severity":"critical","source":"https://osv.dev/vulnerability/MAL-2026-21911"},
+    {"id":"MAL-2026-21912","name":"Malicious code in tickmetric (PyPI)","ecosystem":"pypi","package":"tickmetric","versions":["1.0"],"severity":"critical","source":"https://osv.dev/vulnerability/MAL-2026-21912"},
     {"id":"MAL-2026-2201","name":"Malicious code in privaton-beacon-img-8f3603448690bdde-png (PyPI)","ecosystem":"pypi","package":"privaton-beacon-img-8f3603448690bdde-png","versions":["774.350.288","774.377.534","774.377.646","774.377.756","774.377.865","774.379.660","774.380.294","774.380.481","774.382.470","774.385.202","774.387.931","774.390.648","774.393.364","774.396.88"],"severity":"critical","source":"https://osv.dev/vulnerability/MAL-2026-2201"},
     {"id":"MAL-2026-2233","name":"Malicious code in lightmock (PyPI)","ecosystem":"pypi","package":"lightmock","versions":["0.1.0"],"severity":"critical","source":"https://osv.dev/vulnerability/MAL-2026-2233"},
     {"id":"MAL-2026-2239","name":"Malicious code in chaostoolkit-turbulence (PyPI)","ecosystem":"pypi","package":"chaostoolkit-turbulence","versions":["0.2.1"],"severity":"critical","source":"https://osv.dev/vulnerability/MAL-2026-2239"},
