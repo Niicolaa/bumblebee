@@ -1,7 +1,7 @@
 {
   "schema_version": "0.2.0",
   "_comment": "OSV malicious-packages MAL-* advisories for the npm ecosystem (ossf/malicious-packages, mirrored via osv.dev). Auto-generated; do not hand-edit. Conversion via internal/osv (same as tools/osvcatalog). (shard 4/4, partitioned by FNV32(package) % 4)",
-  "_generated_utc": "2026-12-16T02:25:50Z",
+  "_generated_utc": "2026-12-16T17:21:01Z",
   "_source": "https://github.com/ossf/malicious-packages",
   "entries": [
     {"id":"MAL-2021-1","name":"Malicious code in cxp-jquery (npm)","ecosystem":"npm","package":"cxp-jquery","versions":["*"],"severity":"critical","source":"https://osv.dev/vulnerability/MAL-2021-1"},
@@ -54685,7 +54685,7 @@
     {"id":"MAL-2026-20879","name":"Malicious code in 1cat-tunnel-client (npm)","ecosystem":"npm","package":"1cat-tunnel-client","versions":["*"],"severity":"critical","source":"https://osv.dev/vulnerability/MAL-2026-20879"},
     {"id":"MAL-2026-20880","name":"Malicious code in defantzyy (npm)","ecosystem":"npm","package":"defantzyy","versions":["*"],"severity":"critical","source":"https://osv.dev/vulnerability/MAL-2026-20880"},
     {"id":"MAL-2026-20881","name":"Malicious code in rippel-lib (npm)","ecosystem":"npm","package":"rippel-lib","versions":["*"],"severity":"critical","source":"https://osv.dev/vulnerability/MAL-2026-20881"},
-    {"id":"MAL-2026-20883","name":"Malicious code in tunnel-xinyi (npm)","ecosystem":"npm","package":"tunnel-xinyi","versions":["*"],"severity":"critical","source":"https://osv.dev/vulnerability/MAL-2026-20883"},
+    {"id":"MAL-2026-20883","name":"Malicious code in tunnel-xinyi (npm)","ecosystem":"npm","package":"tunnel-xinyi","versions":["0.1.7"],"severity":"critical","source":"https://osv.dev/vulnerability/MAL-2026-20883"},
     {"id":"MAL-2026-20889","name":"Malicious code in tunnel-zx-linux-armv7 (npm)","ecosystem":"npm","package":"tunnel-zx-linux-armv7","versions":["*"],"severity":"critical","source":"https://osv.dev/vulnerability/MAL-2026-20889"},
     {"id":"MAL-2026-2089","name":"Malicious code in milla-migration (npm)","ecosystem":"npm","package":"milla-migration","versions":["*"],"severity":"critical","source":"https://osv.dev/vulnerability/MAL-2026-2089"},
     {"id":"MAL-2026-20893","name":"Malicious code in ts-hyper-utils (npm)","ecosystem":"npm","package":"ts-hyper-utils","versions":["*"],"severity":"critical","source":"https://osv.dev/vulnerability/MAL-2026-20893"},
@@ -54931,6 +54931,9 @@
     {"id":"MAL-2026-21915","name":"Malicious code in @umage.ai/decks-viewer-win32-x64 (npm)","ecosystem":"npm","package":"@umage.ai/decks-viewer-win32-x64","versions":["6.11.0"],"severity":"critical","source":"https://osv.dev/vulnerability/MAL-2026-21915"},
     {"id":"MAL-2026-21917","name":"Malicious code in betspace-core-ui (npm)","ecosystem":"npm","package":"betspace-core-ui","versions":["9.9.9"],"severity":"critical","source":"https://osv.dev/vulnerability/MAL-2026-21917"},
     {"id":"MAL-2026-2192","name":"Malicious code in changelog-utils-wrapper (npm)","ecosystem":"npm","package":"changelog-utils-wrapper","versions":["*"],"severity":"critical","source":"https://osv.dev/vulnerability/MAL-2026-2192"},
+    {"id":"MAL-2026-21920","name":"Malicious code in @expofp/floorplan (npm)","ecosystem":"npm","package":"@expofp/floorplan","versions":["3.73.0","3.73.1","3.73.2","3.74.0"],"severity":"critical","source":"https://osv.dev/vulnerability/MAL-2026-21920"},
+    {"id":"MAL-2026-21921","name":"Malicious code in @senpi/runtime (npm)","ecosystem":"npm","package":"@senpi/runtime","versions":["3.0.510","3.0.516","3.0.520","3.0.521","3.0.523","3.0.525","3.0.526","3.0.527","3.0.528","3.0.530","3.0.532","3.0.536","3.0.537","3.0.538","3.0.539","3.0.540"],"severity":"critical","source":"https://osv.dev/vulnerability/MAL-2026-21921"},
+    {"id":"MAL-2026-21927","name":"Malicious code in env-flag-fetch-helper (npm)","ecosystem":"npm","package":"env-flag-fetch-helper","versions":["1.0.0"],"severity":"critical","source":"https://osv.dev/vulnerability/MAL-2026-21927"},
     {"id":"MAL-2026-2197","name":"Malicious code in allergan (npm)","ecosystem":"npm","package":"allergan","versions":["999.2.0"],"severity":"critical","source":"https://osv.dev/vulnerability/MAL-2026-2197"},
     {"id":"MAL-2026-2199","name":"Malicious code in omicnavigatorwebapp (npm)","ecosystem":"npm","package":"omicnavigatorwebapp","versions":["*"],"severity":"critical","source":"https://osv.dev/vulnerability/MAL-2026-2199"},
     {"id":"MAL-2026-220","name":"Malicious code in framer-motion-js (npm)","ecosystem":"npm","package":"framer-motion-js","versions":["*"],"severity":"critical","source":"https://osv.dev/vulnerability/MAL-2026-220"},
