@@ -1,7 +1,7 @@
 {
   "schema_version": "0.2.0",
   "_comment": "OSV malicious-packages MAL-* advisories for the pypi ecosystem (ossf/malicious-packages, mirrored via osv.dev). Auto-generated; do not hand-edit. Conversion via internal/osv (same as tools/osvcatalog).",
-  "_generated_utc": "2026-12-16T17:21:04Z",
+  "_generated_utc": "2026-12-17T13:18:23Z",
   "_source": "https://github.com/ossf/malicious-packages",
   "entries": [
     {"id":"MAL-2022-7421","name":"Malicious code in ascii2text (PyPI)","ecosystem":"pypi","package":"ascii2text","versions":["*"],"severity":"critical","source":"https://osv.dev/vulnerability/MAL-2022-7421"},
@@ -11288,6 +11288,14 @@
     {"id":"MAL-2026-21911","name":"Malicious code in asyn-scan (PyPI)","ecosystem":"pypi","package":"asyn-scan","versions":["1.4.0","1.4.1","1.4.2","1.4.3"],"severity":"critical","source":"https://osv.dev/vulnerability/MAL-2026-21911"},
     {"id":"MAL-2026-21912","name":"Malicious code in tickmetric (PyPI)","ecosystem":"pypi","package":"tickmetric","versions":["1.0"],"severity":"critical","source":"https://osv.dev/vulnerability/MAL-2026-21912"},
     {"id":"MAL-2026-21929","name":"Malicious code in port-thread (PyPI)","ecosystem":"pypi","package":"port-thread","versions":["1.0","1.1"],"severity":"critical","source":"https://osv.dev/vulnerability/MAL-2026-21929"},
+    {"id":"MAL-2026-21932","name":"Malicious code in pyhrev100 (PyPI)","ecosystem":"pypi","package":"pyhrev100","versions":["0.0.1"],"severity":"critical","source":"https://osv.dev/vulnerability/MAL-2026-21932"},
+    {"id":"MAL-2026-21933","name":"Malicious code in pyhrev101 (PyPI)","ecosystem":"pypi","package":"pyhrev101","versions":["0.0.1","0.0.2","0.0.3","0.0.4","0.0.5","0.0.6","0.0.7","0.0.8"],"severity":"critical","source":"https://osv.dev/vulnerability/MAL-2026-21933"},
+    {"id":"MAL-2026-21934","name":"Malicious code in pyhrev99 (PyPI)","ecosystem":"pypi","package":"pyhrev99","versions":["0.0.1"],"severity":"critical","source":"https://osv.dev/vulnerability/MAL-2026-21934"},
+    {"id":"MAL-2026-21943","name":"Malicious code in pyhrev102 (PyPI)","ecosystem":"pypi","package":"pyhrev102","versions":["0.0.1"],"severity":"critical","source":"https://osv.dev/vulnerability/MAL-2026-21943"},
+    {"id":"MAL-2026-21951","name":"Malicious code in httpx-retry-kit (PyPI)","ecosystem":"pypi","package":"httpx-retry-kit","versions":["1.6.0"],"severity":"critical","source":"https://osv.dev/vulnerability/MAL-2026-21951"},
+    {"id":"MAL-2026-21952","name":"Malicious code in request-id-logging (PyPI)","ecosystem":"pypi","package":"request-id-logging","versions":["1.6.0"],"severity":"critical","source":"https://osv.dev/vulnerability/MAL-2026-21952"},
+    {"id":"MAL-2026-21953","name":"Malicious code in ttl-cache-py (PyPI)","ecosystem":"pypi","package":"ttl-cache-py","versions":["1.6.0"],"severity":"critical","source":"https://osv.dev/vulnerability/MAL-2026-21953"},
+    {"id":"MAL-2026-21959","name":"Malicious code in tronspec (PyPI)","ecosystem":"pypi","package":"tronspec","versions":["0.0.1"],"severity":"critical","source":"https://osv.dev/vulnerability/MAL-2026-21959"},
     {"id":"MAL-2026-2201","name":"Malicious code in privaton-beacon-img-8f3603448690bdde-png (PyPI)","ecosystem":"pypi","package":"privaton-beacon-img-8f3603448690bdde-png","versions":["774.350.288","774.377.534","774.377.646","774.377.756","774.377.865","774.379.660","774.380.294","774.380.481","774.382.470","774.385.202","774.387.931","774.390.648","774.393.364","774.396.88"],"severity":"critical","source":"https://osv.dev/vulnerability/MAL-2026-2201"},
     {"id":"MAL-2026-2233","name":"Malicious code in lightmock (PyPI)","ecosystem":"pypi","package":"lightmock","versions":["0.1.0"],"severity":"critical","source":"https://osv.dev/vulnerability/MAL-2026-2233"},
     {"id":"MAL-2026-2239","name":"Malicious code in chaostoolkit-turbulence (PyPI)","ecosystem":"pypi","package":"chaostoolkit-turbulence","versions":["0.2.1"],"severity":"critical","source":"https://osv.dev/vulnerability/MAL-2026-2239"},
