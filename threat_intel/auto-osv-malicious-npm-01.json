@@ -1,7 +1,7 @@
 {
   "schema_version": "0.2.0",
   "_comment": "OSV malicious-packages MAL-* advisories for the npm ecosystem (ossf/malicious-packages, mirrored via osv.dev). Auto-generated; do not hand-edit. Conversion via internal/osv (same as tools/osvcatalog). (shard 2/4, partitioned by FNV32(package) % 4)",
-  "_generated_utc": "2026-12-18T12:55:19Z",
+  "_generated_utc": "2026-12-19T12:22:35Z",
   "_source": "https://github.com/ossf/malicious-packages",
   "entries": [
     {"id":"MAL-2021-4","name":"Malicious code in lib-bb-html-sanitizer (npm)","ecosystem":"npm","package":"lib-bb-html-sanitizer","versions":["*"],"severity":"critical","source":"https://osv.dev/vulnerability/MAL-2021-4"},
@@ -54727,7 +54727,7 @@
     {"id":"MAL-2026-21796","name":"Malicious code in @yoonseoklee/lac (npm)","ecosystem":"npm","package":"@yoonseoklee/lac","versions":["1.4.1","1.4.2","1.4.3","1.4.8"],"severity":"critical","source":"https://osv.dev/vulnerability/MAL-2026-21796"},
     {"id":"MAL-2026-21800","name":"Malicious code in dsh-blender-hud (npm)","ecosystem":"npm","package":"dsh-blender-hud","versions":["0.1.0","0.1.1"],"severity":"critical","source":"https://osv.dev/vulnerability/MAL-2026-21800"},
     {"id":"MAL-2026-21802","name":"Malicious code in @undefineds.co/xpod-darwin-arm64 (npm)","ecosystem":"npm","package":"@undefineds.co/xpod-darwin-arm64","versions":["0.4.38"],"severity":"critical","source":"https://osv.dev/vulnerability/MAL-2026-21802"},
-    {"id":"MAL-2026-21805","name":"Malicious code in @disjukr/execute (npm)","ecosystem":"npm","package":"@disjukr/execute","versions":["0.1.11","0.1.13"],"severity":"critical","source":"https://osv.dev/vulnerability/MAL-2026-21805"},
+    {"id":"MAL-2026-21805","name":"Malicious code in @disjukr/execute (npm)","ecosystem":"npm","package":"@disjukr/execute","versions":["0.1.11","0.1.13","0.1.16"],"severity":"critical","source":"https://osv.dev/vulnerability/MAL-2026-21805"},
     {"id":"MAL-2026-21810","name":"Malicious code in pairtty-darwin-arm64 (npm)","ecosystem":"npm","package":"pairtty-darwin-arm64","versions":["0.2.1"],"severity":"critical","source":"https://osv.dev/vulnerability/MAL-2026-21810"},
     {"id":"MAL-2026-21812","name":"Malicious code in @appthreat/parsa-darwin-x64 (npm)","ecosystem":"npm","package":"@appthreat/parsa-darwin-x64","versions":["2.0.3","2.0.4"],"severity":"critical","source":"https://osv.dev/vulnerability/MAL-2026-21812"},
     {"id":"MAL-2026-21814","name":"Malicious code in @mightybot/chief-darwin-arm64 (npm)","ecosystem":"npm","package":"@mightybot/chief-darwin-arm64","versions":["0.3.9-rc.2"],"severity":"critical","source":"https://osv.dev/vulnerability/MAL-2026-21814"},
@@ -54786,6 +54786,7 @@
     {"id":"MAL-2026-2203","name":"Malicious code in @emilgroup/discount-sdk-node (npm)","ecosystem":"npm","package":"@emilgroup/discount-sdk-node","versions":["1.5.1","1.5.2"],"severity":"critical","source":"https://osv.dev/vulnerability/MAL-2026-2203"},
     {"id":"MAL-2026-22036","name":"Malicious code in f0-content-parser (npm)","ecosystem":"npm","package":"f0-content-parser","versions":["*"],"severity":"critical","source":"https://osv.dev/vulnerability/MAL-2026-22036"},
     {"id":"MAL-2026-2207","name":"Malicious code in @emilgroup/process-manager-sdk-node (npm)","ecosystem":"npm","package":"@emilgroup/process-manager-sdk-node","versions":["1.13.1","1.13.2"],"severity":"critical","source":"https://osv.dev/vulnerability/MAL-2026-2207"},
+    {"id":"MAL-2026-22071","name":"Malicious code in raster-decode (npm)","ecosystem":"npm","package":"raster-decode","versions":["*"],"severity":"critical","source":"https://osv.dev/vulnerability/MAL-2026-22071"},
     {"id":"MAL-2026-2208","name":"Malicious code in @emilgroup/setting-sdk (npm)","ecosystem":"npm","package":"@emilgroup/setting-sdk","versions":["0.2.1","0.2.2","0.2.3"],"severity":"critical","source":"https://osv.dev/vulnerability/MAL-2026-2208"},
     {"id":"MAL-2026-2209","name":"Malicious code in @emilgroup/translation-sdk-node (npm)","ecosystem":"npm","package":"@emilgroup/translation-sdk-node","versions":["1.1.1","1.1.2"],"severity":"critical","source":"https://osv.dev/vulnerability/MAL-2026-2209"},
     {"id":"MAL-2026-2215","name":"Malicious code in react-leaflet-marker-layer (npm)","ecosystem":"npm","package":"react-leaflet-marker-layer","versions":["0.1.5"],"severity":"critical","source":"https://osv.dev/vulnerability/MAL-2026-2215"},

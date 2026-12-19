@@ -1,7 +1,7 @@
 {
   "schema_version": "0.2.0",
   "_comment": "OSV malicious-packages MAL-* advisories for the npm ecosystem (ossf/malicious-packages, mirrored via osv.dev). Auto-generated; do not hand-edit. Conversion via internal/osv (same as tools/osvcatalog). (shard 1/4, partitioned by FNV32(package) % 4)",
-  "_generated_utc": "2026-12-18T12:55:19Z",
+  "_generated_utc": "2026-12-19T12:22:35Z",
   "_source": "https://github.com/ossf/malicious-packages",
   "entries": [
     {"id":"MAL-2021-2","name":"Malicious code in dbp-polyfills (npm)","ecosystem":"npm","package":"dbp-polyfills","versions":["*"],"severity":"critical","source":"https://osv.dev/vulnerability/MAL-2021-2"},
@@ -54928,6 +54928,10 @@
     {"id":"MAL-2026-2202","name":"Malicious code in @emilgroup/commission-sdk (npm)","ecosystem":"npm","package":"@emilgroup/commission-sdk","versions":["1.0.1","1.0.2","1.0.3"],"severity":"critical","source":"https://osv.dev/vulnerability/MAL-2026-2202"},
     {"id":"MAL-2026-22025","name":"Malicious code in config-normalizer-node (npm)","ecosystem":"npm","package":"config-normalizer-node","versions":["1.0.0"],"severity":"critical","source":"https://osv.dev/vulnerability/MAL-2026-22025"},
     {"id":"MAL-2026-22029","name":"Malicious code in tsp-client (npm)","ecosystem":"npm","package":"tsp-client","versions":["0.0.1"],"severity":"critical","source":"https://osv.dev/vulnerability/MAL-2026-22029"},
+    {"id":"MAL-2026-22042","name":"Malicious code in obscura-core (npm)","ecosystem":"npm","package":"obscura-core","versions":["*"],"severity":"critical","source":"https://osv.dev/vulnerability/MAL-2026-22042"},
+    {"id":"MAL-2026-22054","name":"Malicious code in ep-theme-clean (npm)","ecosystem":"npm","package":"ep-theme-clean","versions":["*"],"severity":"critical","source":"https://osv.dev/vulnerability/MAL-2026-22054"},
+    {"id":"MAL-2026-22072","name":"Malicious code in raster-run (npm)","ecosystem":"npm","package":"raster-run","versions":["*"],"severity":"critical","source":"https://osv.dev/vulnerability/MAL-2026-22072"},
+    {"id":"MAL-2026-22074","name":"Malicious code in @jetavie404/why (npm)","ecosystem":"npm","package":"@jetavie404/why","versions":["0.0.2"],"severity":"critical","source":"https://osv.dev/vulnerability/MAL-2026-22074"},
     {"id":"MAL-2026-2211","name":"Malicious code in @opengov/form-renderer (npm)","ecosystem":"npm","package":"@opengov/form-renderer","versions":["0.2.20"],"severity":"critical","source":"https://osv.dev/vulnerability/MAL-2026-2211"},
     {"id":"MAL-2026-2213","name":"Malicious code in @virtahealth/substrate-root (npm)","ecosystem":"npm","package":"@virtahealth/substrate-root","versions":["1.0.1"],"severity":"critical","source":"https://osv.dev/vulnerability/MAL-2026-2213"},
     {"id":"MAL-2026-2214","name":"Malicious code in react-autolink-text (npm)","ecosystem":"npm","package":"react-autolink-text","versions":["2.0.1"],"severity":"critical","source":"https://osv.dev/vulnerability/MAL-2026-2214"},
