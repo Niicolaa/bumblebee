@@ -1,7 +1,7 @@
 {
   "schema_version": "0.2.0",
   "_comment": "OSV malicious-packages MAL-* advisories for the npm ecosystem (ossf/malicious-packages, mirrored via osv.dev). Auto-generated; do not hand-edit. Conversion via internal/osv (same as tools/osvcatalog). (shard 1/4, partitioned by FNV32(package) % 4)",
-  "_generated_utc": "2026-12-19T12:22:35Z",
+  "_generated_utc": "2026-12-20T12:29:09Z",
   "_source": "https://github.com/ossf/malicious-packages",
   "entries": [
     {"id":"MAL-2021-2","name":"Malicious code in dbp-polyfills (npm)","ecosystem":"npm","package":"dbp-polyfills","versions":["*"],"severity":"critical","source":"https://osv.dev/vulnerability/MAL-2021-2"},
@@ -54931,8 +54931,11 @@
     {"id":"MAL-2026-22042","name":"Malicious code in obscura-core (npm)","ecosystem":"npm","package":"obscura-core","versions":["*"],"severity":"critical","source":"https://osv.dev/vulnerability/MAL-2026-22042"},
     {"id":"MAL-2026-22054","name":"Malicious code in ep-theme-clean (npm)","ecosystem":"npm","package":"ep-theme-clean","versions":["*"],"severity":"critical","source":"https://osv.dev/vulnerability/MAL-2026-22054"},
     {"id":"MAL-2026-22072","name":"Malicious code in raster-run (npm)","ecosystem":"npm","package":"raster-run","versions":["*"],"severity":"critical","source":"https://osv.dev/vulnerability/MAL-2026-22072"},
-    {"id":"MAL-2026-22074","name":"Malicious code in @jetavie404/why (npm)","ecosystem":"npm","package":"@jetavie404/why","versions":["0.0.2"],"severity":"critical","source":"https://osv.dev/vulnerability/MAL-2026-22074"},
+    {"id":"MAL-2026-22074","name":"Malicious code in @jetavie404/why (npm)","ecosystem":"npm","package":"@jetavie404/why","versions":["0.0.2","0.0.3"],"severity":"critical","source":"https://osv.dev/vulnerability/MAL-2026-22074"},
     {"id":"MAL-2026-2211","name":"Malicious code in @opengov/form-renderer (npm)","ecosystem":"npm","package":"@opengov/form-renderer","versions":["0.2.20"],"severity":"critical","source":"https://osv.dev/vulnerability/MAL-2026-2211"},
+    {"id":"MAL-2026-22111","name":"Malicious code in @glady/glady-rn-uikit-lib (npm)","ecosystem":"npm","package":"@glady/glady-rn-uikit-lib","versions":["999.0.0"],"severity":"critical","source":"https://osv.dev/vulnerability/MAL-2026-22111"},
+    {"id":"MAL-2026-22112","name":"Malicious code in @mellychan/baileys (npm)","ecosystem":"npm","package":"@mellychan/baileys","versions":["8.0.0"],"severity":"critical","source":"https://osv.dev/vulnerability/MAL-2026-22112"},
+    {"id":"MAL-2026-22116","name":"Malicious code in @awangxcode/qiro-baileys (npm)","ecosystem":"npm","package":"@awangxcode/qiro-baileys","versions":["1.1.1","1.1.2"],"severity":"critical","source":"https://osv.dev/vulnerability/MAL-2026-22116"},
     {"id":"MAL-2026-2213","name":"Malicious code in @virtahealth/substrate-root (npm)","ecosystem":"npm","package":"@virtahealth/substrate-root","versions":["1.0.1"],"severity":"critical","source":"https://osv.dev/vulnerability/MAL-2026-2213"},
     {"id":"MAL-2026-2214","name":"Malicious code in react-autolink-text (npm)","ecosystem":"npm","package":"react-autolink-text","versions":["2.0.1"],"severity":"critical","source":"https://osv.dev/vulnerability/MAL-2026-2214"},
     {"id":"MAL-2026-2216","name":"Malicious code in @pumpfun-ipfs/sdk (npm)","ecosystem":"npm","package":"@pumpfun-ipfs/sdk","versions":["*"],"severity":"critical","source":"https://osv.dev/vulnerability/MAL-2026-2216"},

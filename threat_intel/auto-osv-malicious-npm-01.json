@@ -1,7 +1,7 @@
 {
   "schema_version": "0.2.0",
   "_comment": "OSV malicious-packages MAL-* advisories for the npm ecosystem (ossf/malicious-packages, mirrored via osv.dev). Auto-generated; do not hand-edit. Conversion via internal/osv (same as tools/osvcatalog). (shard 2/4, partitioned by FNV32(package) % 4)",
-  "_generated_utc": "2026-12-19T12:22:35Z",
+  "_generated_utc": "2026-12-20T12:29:09Z",
   "_source": "https://github.com/ossf/malicious-packages",
   "entries": [
     {"id":"MAL-2021-4","name":"Malicious code in lib-bb-html-sanitizer (npm)","ecosystem":"npm","package":"lib-bb-html-sanitizer","versions":["*"],"severity":"critical","source":"https://osv.dev/vulnerability/MAL-2021-4"},
@@ -54529,7 +54529,7 @@
     {"id":"MAL-2026-20930","name":"Malicious code in rv0p04 (npm)","ecosystem":"npm","package":"rv0p04","versions":["*"],"severity":"critical","source":"https://osv.dev/vulnerability/MAL-2026-20930"},
     {"id":"MAL-2026-20933","name":"Malicious code in updated-gen-co-ins-meetme-h-a-c-k-gen-erat-or-gbf4bm (npm)","ecosystem":"npm","package":"updated-gen-co-ins-meetme-h-a-c-k-gen-erat-or-gbf4bm","versions":["*"],"severity":"critical","source":"https://osv.dev/vulnerability/MAL-2026-20933"},
     {"id":"MAL-2026-20946","name":"Malicious code in native-rabobank (npm)","ecosystem":"npm","package":"native-rabobank","versions":["1.0.0"],"severity":"critical","source":"https://osv.dev/vulnerability/MAL-2026-20946"},
-    {"id":"MAL-2026-20947","name":"Malicious code in @kazehayadev1/raidenx-baileys (npm)","ecosystem":"npm","package":"@kazehayadev1/raidenx-baileys","versions":["1.0.0"],"severity":"critical","source":"https://osv.dev/vulnerability/MAL-2026-20947"},
+    {"id":"MAL-2026-20947","name":"Malicious code in @kazehayadev1/raidenx-baileys (npm)","ecosystem":"npm","package":"@kazehayadev1/raidenx-baileys","versions":["1.0.0","1.1.0"],"severity":"critical","source":"https://osv.dev/vulnerability/MAL-2026-20947"},
     {"id":"MAL-2026-20951","name":"Malicious code in @dcloude/baileys (npm)","ecosystem":"npm","package":"@dcloude/baileys","versions":["0.0.8","0.0.9","0.1.1","0.1.2","0.1.3","0.1.4"],"severity":"critical","source":"https://osv.dev/vulnerability/MAL-2026-20951"},
     {"id":"MAL-2026-20954","name":"Malicious code in winscanupdate (npm)","ecosystem":"npm","package":"winscanupdate","versions":["1.0.0"],"severity":"critical","source":"https://osv.dev/vulnerability/MAL-2026-20954"},
     {"id":"MAL-2026-20964","name":"Malicious code in @csc-protocol/core (npm)","ecosystem":"npm","package":"@csc-protocol/core","versions":["*"],"severity":"critical","source":"https://osv.dev/vulnerability/MAL-2026-20964"},
@@ -54789,6 +54789,8 @@
     {"id":"MAL-2026-22071","name":"Malicious code in raster-decode (npm)","ecosystem":"npm","package":"raster-decode","versions":["*"],"severity":"critical","source":"https://osv.dev/vulnerability/MAL-2026-22071"},
     {"id":"MAL-2026-2208","name":"Malicious code in @emilgroup/setting-sdk (npm)","ecosystem":"npm","package":"@emilgroup/setting-sdk","versions":["0.2.1","0.2.2","0.2.3"],"severity":"critical","source":"https://osv.dev/vulnerability/MAL-2026-2208"},
     {"id":"MAL-2026-2209","name":"Malicious code in @emilgroup/translation-sdk-node (npm)","ecosystem":"npm","package":"@emilgroup/translation-sdk-node","versions":["1.1.1","1.1.2"],"severity":"critical","source":"https://osv.dev/vulnerability/MAL-2026-2209"},
+    {"id":"MAL-2026-22103","name":"Malicious code in @clanxdev2027/baileys (npm)","ecosystem":"npm","package":"@clanxdev2027/baileys","versions":["2.0.5","2.0.6"],"severity":"critical","source":"https://osv.dev/vulnerability/MAL-2026-22103"},
+    {"id":"MAL-2026-22113","name":"Malicious code in @randev350/baileys (npm)","ecosystem":"npm","package":"@randev350/baileys","versions":["1.0.0"],"severity":"critical","source":"https://osv.dev/vulnerability/MAL-2026-22113"},
     {"id":"MAL-2026-2215","name":"Malicious code in react-leaflet-marker-layer (npm)","ecosystem":"npm","package":"react-leaflet-marker-layer","versions":["0.1.5"],"severity":"critical","source":"https://osv.dev/vulnerability/MAL-2026-2215"},
     {"id":"MAL-2026-2220","name":"Malicious code in @universeorg/dotenv (npm)","ecosystem":"npm","package":"@universeorg/dotenv","versions":["*"],"severity":"critical","source":"https://osv.dev/vulnerability/MAL-2026-2220"},
     {"id":"MAL-2026-2235","name":"Malicious code in srcsrctest (npm)","ecosystem":"npm","package":"srcsrctest","versions":["1.0.3","1.0.6"],"severity":"critical","source":"https://osv.dev/vulnerability/MAL-2026-2235"},

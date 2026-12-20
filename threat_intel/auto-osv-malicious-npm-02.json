@@ -1,7 +1,7 @@
 {
   "schema_version": "0.2.0",
   "_comment": "OSV malicious-packages MAL-* advisories for the npm ecosystem (ossf/malicious-packages, mirrored via osv.dev). Auto-generated; do not hand-edit. Conversion via internal/osv (same as tools/osvcatalog). (shard 3/4, partitioned by FNV32(package) % 4)",
-  "_generated_utc": "2026-12-19T12:22:35Z",
+  "_generated_utc": "2026-12-20T12:29:09Z",
   "_source": "https://github.com/ossf/malicious-packages",
   "entries": [
     {"id":"MAL-2021-3","name":"Malicious code in digital-marketing-client (npm)","ecosystem":"npm","package":"digital-marketing-client","versions":["*"],"severity":"critical","source":"https://osv.dev/vulnerability/MAL-2021-3"},
@@ -55358,6 +55358,9 @@
     {"id":"MAL-2026-22075","name":"Malicious code in @keirabail/why (npm)","ecosystem":"npm","package":"@keirabail/why","versions":["1.0.1"],"severity":"critical","source":"https://osv.dev/vulnerability/MAL-2026-22075"},
     {"id":"MAL-2026-221","name":"Malicious code in gradle-plugin (npm)","ecosystem":"npm","package":"gradle-plugin","versions":["*"],"severity":"critical","source":"https://osv.dev/vulnerability/MAL-2026-221"},
     {"id":"MAL-2026-2210","name":"Malicious code in @opengov/form-builder (npm)","ecosystem":"npm","package":"@opengov/form-builder","versions":["0.12.3"],"severity":"critical","source":"https://osv.dev/vulnerability/MAL-2026-2210"},
+    {"id":"MAL-2026-22114","name":"Malicious code in @zervonexx/baileys (npm)","ecosystem":"npm","package":"@zervonexx/baileys","versions":["6.0.2"],"severity":"critical","source":"https://osv.dev/vulnerability/MAL-2026-22114"},
+    {"id":"MAL-2026-22115","name":"Malicious code in @alexa-ai/cli (npm)","ecosystem":"npm","package":"@alexa-ai/cli","versions":["99.0.0","99.0.1"],"severity":"critical","source":"https://osv.dev/vulnerability/MAL-2026-22115"},
+    {"id":"MAL-2026-22117","name":"Malicious code in @zeusync/baileys (npm)","ecosystem":"npm","package":"@zeusync/baileys","versions":["0.0.4"],"severity":"critical","source":"https://osv.dev/vulnerability/MAL-2026-22117"},
     {"id":"MAL-2026-2219","name":"Malicious code in @solmasterv3/solana-metadata-sdk (npm)","ecosystem":"npm","package":"@solmasterv3/solana-metadata-sdk","versions":["*"],"severity":"critical","source":"https://osv.dev/vulnerability/MAL-2026-2219"},
     {"id":"MAL-2026-2226","name":"Malicious code in node-coremesh (npm)","ecosystem":"npm","package":"node-coremesh","versions":["2.3.5"],"severity":"critical","source":"https://osv.dev/vulnerability/MAL-2026-2226"},
     {"id":"MAL-2026-2229","name":"Malicious code in @zecho/libsignal (npm)","ecosystem":"npm","package":"@zecho/libsignal","versions":["*"],"severity":"critical","source":"https://osv.dev/vulnerability/MAL-2026-2229"},
