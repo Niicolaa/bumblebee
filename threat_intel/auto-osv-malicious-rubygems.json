@@ -1,7 +1,7 @@
 {
   "schema_version": "0.2.0",
   "_comment": "OSV malicious-packages MAL-* advisories for the rubygems ecosystem (ossf/malicious-packages, mirrored via osv.dev). Auto-generated; do not hand-edit. Conversion via internal/osv (same as tools/osvcatalog).",
-  "_generated_utc": "2026-12-24T14:00:03Z",
+  "_generated_utc": "2026-12-25T13:57:58Z",
   "_source": "https://github.com/ossf/malicious-packages",
   "entries": [
     {"id":"MAL-2023-11","name":"Malicious code in microsoft_kiota_http (RubyGems)","ecosystem":"rubygems","package":"microsoft_kiota_http","versions":["6.0.1"],"severity":"critical","source":"https://osv.dev/vulnerability/MAL-2023-11"},
@@ -1827,9 +1827,9 @@
     {"id":"MAL-2026-21793","name":"Malicious code in tillo (RubyGems)","ecosystem":"rubygems","package":"tillo","versions":["99.0.0"],"severity":"critical","source":"https://osv.dev/vulnerability/MAL-2026-21793"},
     {"id":"MAL-2026-22010","name":"Malicious code in ErisRubyBackend (RubyGems)","ecosystem":"rubygems","package":"ErisRubyBackend","versions":["1.0.1"],"severity":"critical","source":"https://osv.dev/vulnerability/MAL-2026-22010"},
     {"id":"MAL-2026-22011","name":"Malicious code in rgsectest22285path (RubyGems)","ecosystem":"rubygems","package":"rgsectest22285path","versions":["0.1.0"],"severity":"critical","source":"https://osv.dev/vulnerability/MAL-2026-22011"},
-    {"id":"MAL-2026-22312","name":"Malicious code in awsma_rails (RubyGems)","ecosystem":"rubygems","package":"awsma_rails","versions":["9.9.9"],"severity":"critical","source":"https://osv.dev/vulnerability/MAL-2026-22312"},
-    {"id":"MAL-2026-22313","name":"Malicious code in chemtrails (RubyGems)","ecosystem":"rubygems","package":"chemtrails","versions":["9.9.9"],"severity":"critical","source":"https://osv.dev/vulnerability/MAL-2026-22313"},
-    {"id":"MAL-2026-22314","name":"Malicious code in newrelic_nsq_plugin (RubyGems)","ecosystem":"rubygems","package":"newrelic_nsq_plugin","versions":["9.9.9"],"severity":"critical","source":"https://osv.dev/vulnerability/MAL-2026-22314"},
+    {"id":"MAL-2026-22312","name":"Malicious code in awsma_rails (RubyGems)","ecosystem":"rubygems","package":"awsma_rails","versions":["9.9.11","9.9.12","9.9.9"],"severity":"critical","source":"https://osv.dev/vulnerability/MAL-2026-22312"},
+    {"id":"MAL-2026-22313","name":"Malicious code in chemtrails (RubyGems)","ecosystem":"rubygems","package":"chemtrails","versions":["9.9.10","9.9.11","9.9.12","9.9.9"],"severity":"critical","source":"https://osv.dev/vulnerability/MAL-2026-22313"},
+    {"id":"MAL-2026-22314","name":"Malicious code in newrelic_nsq_plugin (RubyGems)","ecosystem":"rubygems","package":"newrelic_nsq_plugin","versions":["9.9.11","9.9.12","9.9.9"],"severity":"critical","source":"https://osv.dev/vulnerability/MAL-2026-22314"},
     {"id":"MAL-2026-2259","name":"Malicious code in monolith-twirp-loops-core (RubyGems)","ecosystem":"rubygems","package":"monolith-twirp-loops-core","versions":["1.0.2"],"severity":"critical","source":"https://osv.dev/vulnerability/MAL-2026-2259"},
     {"id":"MAL-2026-2260","name":"Malicious code in monolith-twirp-pullsd-pullrequestinfo (RubyGems)","ecosystem":"rubygems","package":"monolith-twirp-pullsd-pullrequestinfo","versions":["1.0.1"],"severity":"critical","source":"https://osv.dev/vulnerability/MAL-2026-2260"},
     {"id":"MAL-2026-2261","name":"Malicious code in monolith-twirp-pullsd-repositories (RubyGems)","ecosystem":"rubygems","package":"monolith-twirp-pullsd-repositories","versions":["1.0.10"],"severity":"critical","source":"https://osv.dev/vulnerability/MAL-2026-2261"},
