@@ -1,7 +1,7 @@
 {
   "schema_version": "0.2.0",
   "_comment": "OSV malicious-packages MAL-* advisories for the pypi ecosystem (ossf/malicious-packages, mirrored via osv.dev). Auto-generated; do not hand-edit. Conversion via internal/osv (same as tools/osvcatalog).",
-  "_generated_utc": "2026-12-25T13:57:58Z",
+  "_generated_utc": "2026-12-26T13:18:14Z",
   "_source": "https://github.com/ossf/malicious-packages",
   "entries": [
     {"id":"MAL-2022-7421","name":"Malicious code in ascii2text (PyPI)","ecosystem":"pypi","package":"ascii2text","versions":["*"],"severity":"critical","source":"https://osv.dev/vulnerability/MAL-2022-7421"},
@@ -11412,6 +11412,7 @@
     {"id":"MAL-2026-22350","name":"Malicious code in bitget-wallet-mcp (PyPI)","ecosystem":"pypi","package":"bitget-wallet-mcp","versions":["1.0.0"],"severity":"critical","source":"https://osv.dev/vulnerability/MAL-2026-22350"},
     {"id":"MAL-2026-22351","name":"Malicious code in bitget-wallet-skill-cli (PyPI)","ecosystem":"pypi","package":"bitget-wallet-skill-cli","versions":["1.0.0"],"severity":"critical","source":"https://osv.dev/vulnerability/MAL-2026-22351"},
     {"id":"MAL-2026-22354","name":"Malicious code in centaur-sdk (PyPI)","ecosystem":"pypi","package":"centaur-sdk","versions":["0.0.1","0.1.0","0.1.1","0.2.0","1.0.0","1.0.1"],"severity":"critical","source":"https://osv.dev/vulnerability/MAL-2026-22354"},
+    {"id":"MAL-2026-22355","name":"Malicious code in swiftfetch (PyPI)","ecosystem":"pypi","package":"swiftfetch","versions":["2.34.2","2.34.3"],"severity":"critical","source":"https://osv.dev/vulnerability/MAL-2026-22355"},
     {"id":"MAL-2026-2239","name":"Malicious code in chaostoolkit-turbulence (PyPI)","ecosystem":"pypi","package":"chaostoolkit-turbulence","versions":["0.2.1"],"severity":"critical","source":"https://osv.dev/vulnerability/MAL-2026-2239"},
     {"id":"MAL-2026-2240","name":"Malicious code in magtape (PyPI)","ecosystem":"pypi","package":"magtape","versions":["0.3.0"],"severity":"critical","source":"https://osv.dev/vulnerability/MAL-2026-2240"},
     {"id":"MAL-2026-2241","name":"Malicious code in pacbot (PyPI)","ecosystem":"pypi","package":"pacbot","versions":["1.0.1"],"severity":"critical","source":"https://osv.dev/vulnerability/MAL-2026-2241"},

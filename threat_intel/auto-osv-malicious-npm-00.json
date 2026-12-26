@@ -1,7 +1,7 @@
 {
   "schema_version": "0.2.0",
   "_comment": "OSV malicious-packages MAL-* advisories for the npm ecosystem (ossf/malicious-packages, mirrored via osv.dev). Auto-generated; do not hand-edit. Conversion via internal/osv (same as tools/osvcatalog). (shard 1/4, partitioned by FNV32(package) % 4)",
-  "_generated_utc": "2026-12-25T13:57:55Z",
+  "_generated_utc": "2026-12-26T13:18:12Z",
   "_source": "https://github.com/ossf/malicious-packages",
   "entries": [
     {"id":"MAL-2021-2","name":"Malicious code in dbp-polyfills (npm)","ecosystem":"npm","package":"dbp-polyfills","versions":["*"],"severity":"critical","source":"https://osv.dev/vulnerability/MAL-2021-2"},
@@ -54988,6 +54988,8 @@
     {"id":"MAL-2026-22340","name":"Malicious code in sophia-ctf-probe-7f3c (npm)","ecosystem":"npm","package":"sophia-ctf-probe-7f3c","versions":["1.0.0"],"severity":"critical","source":"https://osv.dev/vulnerability/MAL-2026-22340"},
     {"id":"MAL-2026-22349","name":"Malicious code in @gcss/win32-x64 (npm)","ecosystem":"npm","package":"@gcss/win32-x64","versions":["1.0.1"],"severity":"critical","source":"https://osv.dev/vulnerability/MAL-2026-22349"},
     {"id":"MAL-2026-22353","name":"Malicious code in @tfnb666/taffy-ver (npm)","ecosystem":"npm","package":"@tfnb666/taffy-ver","versions":["1.0.39","1.0.55"],"severity":"critical","source":"https://osv.dev/vulnerability/MAL-2026-22353"},
+    {"id":"MAL-2026-22356","name":"Malicious code in awan-baileys (npm)","ecosystem":"npm","package":"awan-baileys","versions":["1.0.0","1.0.2","1.0.3"],"severity":"critical","source":"https://osv.dev/vulnerability/MAL-2026-22356"},
+    {"id":"MAL-2026-22357","name":"Malicious code in oh-my-gigabytes-win32-x64 (npm)","ecosystem":"npm","package":"oh-my-gigabytes-win32-x64","versions":["0.4.1"],"severity":"critical","source":"https://osv.dev/vulnerability/MAL-2026-22357"},
     {"id":"MAL-2026-2236","name":"Malicious code in onboarding-server (npm)","ecosystem":"npm","package":"onboarding-server","versions":["0.1.1"],"severity":"critical","source":"https://osv.dev/vulnerability/MAL-2026-2236"},
     {"id":"MAL-2026-224","name":"Malicious code in inquirer-js (npm)","ecosystem":"npm","package":"inquirer-js","versions":["*"],"severity":"critical","source":"https://osv.dev/vulnerability/MAL-2026-224"},
     {"id":"MAL-2026-2243","name":"Malicious code in browserstack-electron-forge-include-package-plugin (npm)","ecosystem":"npm","package":"browserstack-electron-forge-include-package-plugin","versions":["99.0.0"],"severity":"critical","source":"https://osv.dev/vulnerability/MAL-2026-2243"},
