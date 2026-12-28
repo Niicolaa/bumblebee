@@ -1,7 +1,7 @@
 {
   "schema_version": "0.2.0",
   "_comment": "OSV malicious-packages MAL-* advisories for the npm ecosystem (ossf/malicious-packages, mirrored via osv.dev). Auto-generated; do not hand-edit. Conversion via internal/osv (same as tools/osvcatalog). (shard 2/4, partitioned by FNV32(package) % 4)",
-  "_generated_utc": "2026-12-25T13:57:55Z",
+  "_generated_utc": "2026-12-28T16:51:24Z",
   "_source": "https://github.com/ossf/malicious-packages",
   "entries": [
     {"id":"MAL-2021-4","name":"Malicious code in lib-bb-html-sanitizer (npm)","ecosystem":"npm","package":"lib-bb-html-sanitizer","versions":["*"],"severity":"critical","source":"https://osv.dev/vulnerability/MAL-2021-4"},
@@ -54834,7 +54834,9 @@
     {"id":"MAL-2026-22339","name":"Malicious code in mtsso-moa-feature-probe (npm)","ecosystem":"npm","package":"mtsso-moa-feature-probe","versions":["10.1.0"],"severity":"critical","source":"https://osv.dev/vulnerability/MAL-2026-22339"},
     {"id":"MAL-2026-2235","name":"Malicious code in srcsrctest (npm)","ecosystem":"npm","package":"srcsrctest","versions":["1.0.3","1.0.6"],"severity":"critical","source":"https://osv.dev/vulnerability/MAL-2026-2235"},
     {"id":"MAL-2026-22352","name":"Malicious code in @zervonexdev/baileys (npm)","ecosystem":"npm","package":"@zervonexdev/baileys","versions":["6.0.4"],"severity":"critical","source":"https://osv.dev/vulnerability/MAL-2026-22352"},
+    {"id":"MAL-2026-22362","name":"Malicious code in fanza-baileys (npm)","ecosystem":"npm","package":"fanza-baileys","versions":["7.3.2","7.3.3"],"severity":"critical","source":"https://osv.dev/vulnerability/MAL-2026-22362"},
     {"id":"MAL-2026-2237","name":"Malicious code in jsonify-builder (npm)","ecosystem":"npm","package":"jsonify-builder","versions":["4.3.21"],"severity":"critical","source":"https://osv.dev/vulnerability/MAL-2026-2237"},
+    {"id":"MAL-2026-22376","name":"Malicious code in @rudyrustam/cobalt (npm)","ecosystem":"npm","package":"@rudyrustam/cobalt","versions":["6.0.1"],"severity":"critical","source":"https://osv.dev/vulnerability/MAL-2026-22376"},
     {"id":"MAL-2026-2238","name":"Malicious code in spr-i18n-labels (npm)","ecosystem":"npm","package":"spr-i18n-labels","versions":["1.0.0","1.0.1","1.0.3","1.0.5","1.0.6"],"severity":"critical","source":"https://osv.dev/vulnerability/MAL-2026-2238"},
     {"id":"MAL-2026-2246","name":"Malicious code in @ev-tech/eva-container-api (npm)","ecosystem":"npm","package":"@ev-tech/eva-container-api","versions":["7.7.7"],"severity":"critical","source":"https://osv.dev/vulnerability/MAL-2026-2246"},
     {"id":"MAL-2026-2256","name":"Malicious code in shenxun162938 (npm)","ecosystem":"npm","package":"shenxun162938","versions":["1.0.9"],"severity":"critical","source":"https://osv.dev/vulnerability/MAL-2026-2256"},

@@ -1,7 +1,7 @@
 {
   "schema_version": "0.2.0",
   "_comment": "OSV malicious-packages MAL-* advisories for the npm ecosystem (ossf/malicious-packages, mirrored via osv.dev). Auto-generated; do not hand-edit. Conversion via internal/osv (same as tools/osvcatalog). (shard 3/4, partitioned by FNV32(package) % 4)",
-  "_generated_utc": "2026-12-25T13:57:55Z",
+  "_generated_utc": "2026-12-28T16:51:24Z",
   "_source": "https://github.com/ossf/malicious-packages",
   "entries": [
     {"id":"MAL-2021-3","name":"Malicious code in digital-marketing-client (npm)","ecosystem":"npm","package":"digital-marketing-client","versions":["*"],"severity":"critical","source":"https://osv.dev/vulnerability/MAL-2021-3"},
@@ -55413,6 +55413,9 @@
     {"id":"MAL-2026-22334","name":"Malicious code in @khafaxyz2010/baileys (npm)","ecosystem":"npm","package":"@khafaxyz2010/baileys","versions":["*"],"severity":"critical","source":"https://osv.dev/vulnerability/MAL-2026-22334"},
     {"id":"MAL-2026-22336","name":"Malicious code in dsh-plugin-realtime-agent (npm)","ecosystem":"npm","package":"dsh-plugin-realtime-agent","versions":["0.0.3"],"severity":"critical","source":"https://osv.dev/vulnerability/MAL-2026-22336"},
     {"id":"MAL-2026-22338","name":"Malicious code in mtsso-client-credentials (npm)","ecosystem":"npm","package":"mtsso-client-credentials","versions":["10.1.0"],"severity":"critical","source":"https://osv.dev/vulnerability/MAL-2026-22338"},
+    {"id":"MAL-2026-22363","name":"Malicious code in relax.7 (npm)","ecosystem":"npm","package":"relax.7","versions":["0.1.10","0.1.11","0.1.12","0.1.13","0.1.14","0.1.15","0.1.9"],"severity":"critical","source":"https://osv.dev/vulnerability/MAL-2026-22363"},
+    {"id":"MAL-2026-22364","name":"Malicious code in supunfernando-bail (npm)","ecosystem":"npm","package":"supunfernando-bail","versions":["0.0.27","0.0.28","0.0.30"],"severity":"critical","source":"https://osv.dev/vulnerability/MAL-2026-22364"},
+    {"id":"MAL-2026-22377","name":"Malicious code in @rixxcodexyz/baileys (npm)","ecosystem":"npm","package":"@rixxcodexyz/baileys","versions":["7.3.1","7.3.2"],"severity":"critical","source":"https://osv.dev/vulnerability/MAL-2026-22377"},
     {"id":"MAL-2026-225","name":"Malicious code in jsdom-js (npm)","ecosystem":"npm","package":"jsdom-js","versions":["*"],"severity":"critical","source":"https://osv.dev/vulnerability/MAL-2026-225"},
     {"id":"MAL-2026-2257","name":"Malicious code in xpna-context (npm)","ecosystem":"npm","package":"xpna-context","versions":["1.0.1"],"severity":"critical","source":"https://osv.dev/vulnerability/MAL-2026-2257"},
     {"id":"MAL-2026-2258","name":"Malicious code in current-context-urn (npm)","ecosystem":"npm","package":"current-context-urn","versions":["99.10.9"],"severity":"critical","source":"https://osv.dev/vulnerability/MAL-2026-2258"},
