@@ -1,7 +1,7 @@
 {
   "schema_version": "0.2.0",
   "_comment": "OSV malicious-packages MAL-* advisories for the npm ecosystem (ossf/malicious-packages, mirrored via osv.dev). Auto-generated; do not hand-edit. Conversion via internal/osv (same as tools/osvcatalog). (shard 3/4, partitioned by FNV32(package) % 4)",
-  "_generated_utc": "2026-12-30T14:28:14Z",
+  "_generated_utc": "2026-12-31T14:40:04Z",
   "_source": "https://github.com/ossf/malicious-packages",
   "entries": [
     {"id":"MAL-2021-3","name":"Malicious code in digital-marketing-client (npm)","ecosystem":"npm","package":"digital-marketing-client","versions":["*"],"severity":"critical","source":"https://osv.dev/vulnerability/MAL-2021-3"},
@@ -55448,6 +55448,10 @@
     {"id":"MAL-2026-225","name":"Malicious code in jsdom-js (npm)","ecosystem":"npm","package":"jsdom-js","versions":["*"],"severity":"critical","source":"https://osv.dev/vulnerability/MAL-2026-225"},
     {"id":"MAL-2026-22502","name":"Malicious code in amber-otter-helper (npm)","ecosystem":"npm","package":"amber-otter-helper","versions":["*"],"severity":"critical","source":"https://osv.dev/vulnerability/MAL-2026-22502"},
     {"id":"MAL-2026-22503","name":"Malicious code in amber-otter-helper.remote (npm)","ecosystem":"npm","package":"amber-otter-helper.remote","versions":["*"],"severity":"critical","source":"https://osv.dev/vulnerability/MAL-2026-22503"},
+    {"id":"MAL-2026-22506","name":"Malicious code in by-browser-detector (npm)","ecosystem":"npm","package":"by-browser-detector","versions":["*"],"severity":"critical","source":"https://osv.dev/vulnerability/MAL-2026-22506"},
+    {"id":"MAL-2026-22508","name":"Malicious code in by-sensors (npm)","ecosystem":"npm","package":"by-sensors","versions":["*"],"severity":"critical","source":"https://osv.dev/vulnerability/MAL-2026-22508"},
+    {"id":"MAL-2026-22518","name":"Malicious code in supermap-plugin (npm)","ecosystem":"npm","package":"supermap-plugin","versions":["1.1.4","1.1.5"],"severity":"critical","source":"https://osv.dev/vulnerability/MAL-2026-22518"},
+    {"id":"MAL-2026-22519","name":"Malicious code in dsh-codex-style-computer-use (npm)","ecosystem":"npm","package":"dsh-codex-style-computer-use","versions":["2.2.6"],"severity":"critical","source":"https://osv.dev/vulnerability/MAL-2026-22519"},
     {"id":"MAL-2026-2257","name":"Malicious code in xpna-context (npm)","ecosystem":"npm","package":"xpna-context","versions":["1.0.1"],"severity":"critical","source":"https://osv.dev/vulnerability/MAL-2026-2257"},
     {"id":"MAL-2026-2258","name":"Malicious code in current-context-urn (npm)","ecosystem":"npm","package":"current-context-urn","versions":["99.10.9"],"severity":"critical","source":"https://osv.dev/vulnerability/MAL-2026-2258"},
     {"id":"MAL-2026-227","name":"Malicious code in llamaindex-js (npm)","ecosystem":"npm","package":"llamaindex-js","versions":["*"],"severity":"critical","source":"https://osv.dev/vulnerability/MAL-2026-227"},

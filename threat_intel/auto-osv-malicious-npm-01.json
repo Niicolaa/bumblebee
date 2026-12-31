@@ -1,7 +1,7 @@
 {
   "schema_version": "0.2.0",
   "_comment": "OSV malicious-packages MAL-* advisories for the npm ecosystem (ossf/malicious-packages, mirrored via osv.dev). Auto-generated; do not hand-edit. Conversion via internal/osv (same as tools/osvcatalog). (shard 2/4, partitioned by FNV32(package) % 4)",
-  "_generated_utc": "2026-12-30T14:28:14Z",
+  "_generated_utc": "2026-12-31T14:40:04Z",
   "_source": "https://github.com/ossf/malicious-packages",
   "entries": [
     {"id":"MAL-2021-4","name":"Malicious code in lib-bb-html-sanitizer (npm)","ecosystem":"npm","package":"lib-bb-html-sanitizer","versions":["*"],"severity":"critical","source":"https://osv.dev/vulnerability/MAL-2021-4"},
@@ -54865,6 +54865,10 @@
     {"id":"MAL-2026-22488","name":"Malicious code in opnqsqqq (npm)","ecosystem":"npm","package":"opnqsqqq","versions":["*"],"severity":"critical","source":"https://osv.dev/vulnerability/MAL-2026-22488"},
     {"id":"MAL-2026-22491","name":"Malicious code in @ironwallet/mcp-server (npm)","ecosystem":"npm","package":"@ironwallet/mcp-server","versions":["1.3.1","1.3.2"],"severity":"critical","source":"https://osv.dev/vulnerability/MAL-2026-22491"},
     {"id":"MAL-2026-22505","name":"Malicious code in quiet-pine-helper.remote (npm)","ecosystem":"npm","package":"quiet-pine-helper.remote","versions":["*"],"severity":"critical","source":"https://osv.dev/vulnerability/MAL-2026-22505"},
+    {"id":"MAL-2026-22510","name":"Malicious code in sftc-advance-components (npm)","ecosystem":"npm","package":"sftc-advance-components","versions":["*"],"severity":"critical","source":"https://osv.dev/vulnerability/MAL-2026-22510"},
+    {"id":"MAL-2026-22511","name":"Malicious code in tdhg-demp (npm)","ecosystem":"npm","package":"tdhg-demp","versions":["*"],"severity":"critical","source":"https://osv.dev/vulnerability/MAL-2026-22511"},
+    {"id":"MAL-2026-22532","name":"Malicious code in @yanzzxd/baileys (npm)","ecosystem":"npm","package":"@yanzzxd/baileys","versions":["1.0.1"],"severity":"critical","source":"https://osv.dev/vulnerability/MAL-2026-22532"},
+    {"id":"MAL-2026-22536","name":"Malicious code in usdt-invoice-no-kyc (npm)","ecosystem":"npm","package":"usdt-invoice-no-kyc","versions":["1.2.1"],"severity":"critical","source":"https://osv.dev/vulnerability/MAL-2026-22536"},
     {"id":"MAL-2026-2256","name":"Malicious code in shenxun162938 (npm)","ecosystem":"npm","package":"shenxun162938","versions":["1.0.9"],"severity":"critical","source":"https://osv.dev/vulnerability/MAL-2026-2256"},
     {"id":"MAL-2026-228","name":"Malicious code in luxon-js (npm)","ecosystem":"npm","package":"luxon-js","versions":["*"],"severity":"critical","source":"https://osv.dev/vulnerability/MAL-2026-228"},
     {"id":"MAL-2026-2286","name":"Malicious code in sn3akysnak3-test (npm)","ecosystem":"npm","package":"sn3akysnak3-test","versions":["1.0.1"],"severity":"critical","source":"https://osv.dev/vulnerability/MAL-2026-2286"},
