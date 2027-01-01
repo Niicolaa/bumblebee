@@ -1,7 +1,7 @@
 {
   "schema_version": "0.2.0",
   "_comment": "OSV malicious-packages MAL-* advisories for the npm ecosystem (ossf/malicious-packages, mirrored via osv.dev). Auto-generated; do not hand-edit. Conversion via internal/osv (same as tools/osvcatalog). (shard 4/4, partitioned by FNV32(package) % 4)",
-  "_generated_utc": "2026-12-31T14:40:04Z",
+  "_generated_utc": "2027-01-01T15:03:27Z",
   "_source": "https://github.com/ossf/malicious-packages",
   "entries": [
     {"id":"MAL-2021-1","name":"Malicious code in cxp-jquery (npm)","ecosystem":"npm","package":"cxp-jquery","versions":["*"],"severity":"critical","source":"https://osv.dev/vulnerability/MAL-2021-1"},
@@ -56319,6 +56319,7 @@
     {"id":"MAL-2026-990","name":"Malicious code in vl-ui-body (npm)","ecosystem":"npm","package":"vl-ui-body","versions":["10.1.1"],"severity":"critical","source":"https://osv.dev/vulnerability/MAL-2026-990"},
     {"id":"MAL-2026-992","name":"Malicious code in vl-ui-button (npm)","ecosystem":"npm","package":"vl-ui-button","versions":["10.1.1"],"severity":"critical","source":"https://osv.dev/vulnerability/MAL-2026-992"},
     {"id":"MAL-2026-994","name":"Malicious code in vl-ui-code-preview (npm)","ecosystem":"npm","package":"vl-ui-code-preview","versions":["10.1.1"],"severity":"critical","source":"https://osv.dev/vulnerability/MAL-2026-994"},
-    {"id":"MAL-2026-999","name":"Malicious code in react-dropzone-truffle (npm)","ecosystem":"npm","package":"react-dropzone-truffle","versions":["100.11.9","100.12.0","100.12.5","100.13.5","100.19.5","100.21.9","100.22.9","100.25.9","100.27.9","100.5.0","100.6.9","20.0.0","20.1.1","20.5.0","20.5.1","99.99.9"],"severity":"critical","source":"https://osv.dev/vulnerability/MAL-2026-999"}
+    {"id":"MAL-2026-999","name":"Malicious code in react-dropzone-truffle (npm)","ecosystem":"npm","package":"react-dropzone-truffle","versions":["100.11.9","100.12.0","100.12.5","100.13.5","100.19.5","100.21.9","100.22.9","100.25.9","100.27.9","100.5.0","100.6.9","20.0.0","20.1.1","20.5.0","20.5.1","99.99.9"],"severity":"critical","source":"https://osv.dev/vulnerability/MAL-2026-999"},
+    {"id":"MAL-2027-4","name":"Malicious code in @kestiro/cli-linux-arm64 (npm)","ecosystem":"npm","package":"@kestiro/cli-linux-arm64","versions":["0.1.1"],"severity":"critical","source":"https://osv.dev/vulnerability/MAL-2027-4"}
   ]
 }

@@ -1,7 +1,7 @@
 {
   "schema_version": "0.2.0",
   "_comment": "OSV malicious-packages MAL-* advisories for the pypi ecosystem (ossf/malicious-packages, mirrored via osv.dev). Auto-generated; do not hand-edit. Conversion via internal/osv (same as tools/osvcatalog).",
-  "_generated_utc": "2026-12-31T14:40:08Z",
+  "_generated_utc": "2027-01-01T15:03:30Z",
   "_source": "https://github.com/ossf/malicious-packages",
   "entries": [
     {"id":"MAL-2022-7421","name":"Malicious code in ascii2text (PyPI)","ecosystem":"pypi","package":"ascii2text","versions":["*"],"severity":"critical","source":"https://osv.dev/vulnerability/MAL-2022-7421"},
@@ -11467,6 +11467,7 @@
     {"id":"MAL-2026-22533","name":"Malicious code in machine-learning-safe-json (PyPI)","ecosystem":"pypi","package":"machine-learning-safe-json","versions":["1.1.2"],"severity":"critical","source":"https://osv.dev/vulnerability/MAL-2026-22533"},
     {"id":"MAL-2026-22537","name":"Malicious code in ankitx-helper (PyPI)","ecosystem":"pypi","package":"ankitx-helper","versions":["1.0.0","1.0.1"],"severity":"critical","source":"https://osv.dev/vulnerability/MAL-2026-22537"},
     {"id":"MAL-2026-22538","name":"Malicious code in litespan (PyPI)","ecosystem":"pypi","package":"litespan","versions":["2.4.7"],"severity":"critical","source":"https://osv.dev/vulnerability/MAL-2026-22538"},
+    {"id":"MAL-2026-22539","name":"Malicious code in squirrel-signaling (PyPI)","ecosystem":"pypi","package":"squirrel-signaling","versions":["0.1.1","0.1.3"],"severity":"critical","source":"https://osv.dev/vulnerability/MAL-2026-22539"},
     {"id":"MAL-2026-2254","name":"Malicious code in telnyx (PyPI)","ecosystem":"pypi","package":"telnyx","versions":["4.87.1","4.87.2"],"severity":"critical","source":"https://osv.dev/vulnerability/MAL-2026-2254"},
     {"id":"MAL-2026-2255","name":"Malicious code in thisismytest123 (PyPI)","ecosystem":"pypi","package":"thisismytest123","versions":["1.0.0","2.0.0"],"severity":"critical","source":"https://osv.dev/vulnerability/MAL-2026-2255"},
     {"id":"MAL-2026-2268","name":"Malicious code in gemini-ai-api (PyPI)","ecosystem":"pypi","package":"gemini-ai-api","versions":["2.33.0"],"severity":"critical","source":"https://osv.dev/vulnerability/MAL-2026-2268"},
@@ -12333,6 +12334,7 @@
     {"id":"MAL-2026-982","name":"Malicious code in trunket-dev-driver (PyPI)","ecosystem":"pypi","package":"trunket-dev-driver","versions":["0.1.0"],"severity":"critical","source":"https://osv.dev/vulnerability/MAL-2026-982"},
     {"id":"MAL-2026-983","name":"Malicious code in tensorflow-opt (PyPI)","ecosystem":"pypi","package":"tensorflow-opt","versions":["0.10","0.11","0.12","0.13","0.14","0.15","0.16","0.17","0.18","0.19","0.20","0.21","0.22","0.23","0.24","0.25","0.26","0.27","0.28","0.29","0.30","0.40","0.6","0.7","0.8","0.9"],"severity":"critical","source":"https://osv.dev/vulnerability/MAL-2026-983"},
     {"id":"MAL-2026-984","name":"Malicious code in myasicapi (PyPI)","ecosystem":"pypi","package":"myasicapi","versions":["0.2.5"],"severity":"critical","source":"https://osv.dev/vulnerability/MAL-2026-984"},
-    {"id":"MAL-2026-99","name":"Malicious code in testingpy (PyPI)","ecosystem":"pypi","package":"testingpy","versions":["0.1.3"],"severity":"critical","source":"https://osv.dev/vulnerability/MAL-2026-99"}
+    {"id":"MAL-2026-99","name":"Malicious code in testingpy (PyPI)","ecosystem":"pypi","package":"testingpy","versions":["0.1.3"],"severity":"critical","source":"https://osv.dev/vulnerability/MAL-2026-99"},
+    {"id":"MAL-2027-3","name":"Malicious code in nb-micromamba-kernels (PyPI)","ecosystem":"pypi","package":"nb-micromamba-kernels","versions":["99.0.0"],"severity":"critical","source":"https://osv.dev/vulnerability/MAL-2027-3"}
   ]
 }

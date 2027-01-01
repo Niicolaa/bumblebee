@@ -1,7 +1,7 @@
 {
   "schema_version": "0.2.0",
   "_comment": "OSV malicious-packages MAL-* advisories for the npm ecosystem (ossf/malicious-packages, mirrored via osv.dev). Auto-generated; do not hand-edit. Conversion via internal/osv (same as tools/osvcatalog). (shard 1/4, partitioned by FNV32(package) % 4)",
-  "_generated_utc": "2026-12-31T14:40:04Z",
+  "_generated_utc": "2027-01-01T15:03:27Z",
   "_source": "https://github.com/ossf/malicious-packages",
   "entries": [
     {"id":"MAL-2021-2","name":"Malicious code in dbp-polyfills (npm)","ecosystem":"npm","package":"dbp-polyfills","versions":["*"],"severity":"critical","source":"https://osv.dev/vulnerability/MAL-2021-2"},
@@ -56228,6 +56228,7 @@
     {"id":"MAL-2026-972","name":"Malicious code in uudi (npm)","ecosystem":"npm","package":"uudi","versions":["*"],"severity":"critical","source":"https://osv.dev/vulnerability/MAL-2026-972"},
     {"id":"MAL-2026-981","name":"Malicious code in dt-fe-t2d-marketplace (npm)","ecosystem":"npm","package":"dt-fe-t2d-marketplace","versions":["71.0.2"],"severity":"critical","source":"https://osv.dev/vulnerability/MAL-2026-981"},
     {"id":"MAL-2026-986","name":"Malicious code in en-thrift-internal (npm)","ecosystem":"npm","package":"en-thrift-internal","versions":["2.99.9","2.99.91"],"severity":"critical","source":"https://osv.dev/vulnerability/MAL-2026-986"},
-    {"id":"MAL-2026-998","name":"Malicious code in rbxm-tools (npm)","ecosystem":"npm","package":"rbxm-tools","versions":["*"],"severity":"critical","source":"https://osv.dev/vulnerability/MAL-2026-998"}
+    {"id":"MAL-2026-998","name":"Malicious code in rbxm-tools (npm)","ecosystem":"npm","package":"rbxm-tools","versions":["*"],"severity":"critical","source":"https://osv.dev/vulnerability/MAL-2026-998"},
+    {"id":"MAL-2027-1","name":"Malicious code in ssrce-pkgpub-probe-cec9d9 (npm)","ecosystem":"npm","package":"ssrce-pkgpub-probe-cec9d9","versions":["1.1.15"],"severity":"critical","source":"https://osv.dev/vulnerability/MAL-2027-1"}
   ]
 }

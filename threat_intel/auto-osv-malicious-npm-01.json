@@ -1,7 +1,7 @@
 {
   "schema_version": "0.2.0",
   "_comment": "OSV malicious-packages MAL-* advisories for the npm ecosystem (ossf/malicious-packages, mirrored via osv.dev). Auto-generated; do not hand-edit. Conversion via internal/osv (same as tools/osvcatalog). (shard 2/4, partitioned by FNV32(package) % 4)",
-  "_generated_utc": "2026-12-31T14:40:04Z",
+  "_generated_utc": "2027-01-01T15:03:27Z",
   "_source": "https://github.com/ossf/malicious-packages",
   "entries": [
     {"id":"MAL-2021-4","name":"Malicious code in lib-bb-html-sanitizer (npm)","ecosystem":"npm","package":"lib-bb-html-sanitizer","versions":["*"],"severity":"critical","source":"https://osv.dev/vulnerability/MAL-2021-4"},
@@ -56140,6 +56140,7 @@
     {"id":"MAL-2026-978","name":"Malicious code in microsoft-cms-client (npm)","ecosystem":"npm","package":"microsoft-cms-client","versions":["99.0.0","99.1.0"],"severity":"critical","source":"https://osv.dev/vulnerability/MAL-2026-978"},
     {"id":"MAL-2026-980","name":"Malicious code in the-storyverse (npm)","ecosystem":"npm","package":"the-storyverse","versions":["5.6.9"],"severity":"critical","source":"https://osv.dev/vulnerability/MAL-2026-980"},
     {"id":"MAL-2026-985","name":"Malicious code in conduit-utils (npm)","ecosystem":"npm","package":"conduit-utils","versions":["2.95.0","3.99.0"],"severity":"critical","source":"https://osv.dev/vulnerability/MAL-2026-985"},
-    {"id":"MAL-2026-987","name":"Malicious code in vl-ui-accessibility (npm)","ecosystem":"npm","package":"vl-ui-accessibility","versions":["99.99.1"],"severity":"critical","source":"https://osv.dev/vulnerability/MAL-2026-987"}
+    {"id":"MAL-2026-987","name":"Malicious code in vl-ui-accessibility (npm)","ecosystem":"npm","package":"vl-ui-accessibility","versions":["99.99.1"],"severity":"critical","source":"https://osv.dev/vulnerability/MAL-2026-987"},
+    {"id":"MAL-2027-5","name":"Malicious code in chatly-sdk (npm)","ecosystem":"npm","package":"chatly-sdk","versions":["3.1.0"],"severity":"critical","source":"https://osv.dev/vulnerability/MAL-2027-5"}
   ]
 }
